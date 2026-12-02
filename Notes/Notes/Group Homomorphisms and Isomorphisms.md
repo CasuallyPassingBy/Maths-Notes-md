@@ -1,0 +1,73 @@
+---
+tags:
+  - GroupTheory
+---
+Subjects: [[Group Theory]]
+Links: [[Groups]], [[Functions]], [[Normal Subgroups and Quotient Groups]], [[Symmetric Group]], [[Automorphism Group]], [[Endomorphism Ring]]
+
+**Def:** If a function between two groups $\phi: G \to G'$ satisfying that $\phi(ab) = \phi(a) \phi(b)$ for all $a, b\in G$, then we say that $\phi$ is a *group homomorphism*, or a *group morphism*, of $G$ on $G'$. In the case that $G' = G$, then $\phi$ is called a *group endomorphism*. 
+
+**Lemma:** Let $\phi: G\to G'$ is a group homomorphism. Entonces, 
+- $\phi(e) = e'$, where $e\in G$ and $e'\in G'$ are the respective identities
+- If $g \in G$, then $\phi(g^{-1}) = \phi(g)^{-1}$
+
+A common example, is that $N \trianglelefteq G$ is a normal subgroup is a natural function from $G$ to $G/N$, and $\rho: G \to G/N$ given by $\rho(g) = gN$. This is the *canonical homomorphism* or *canonical morphism*, and it is surjective. 
+
+**Prop:** Let $\phi: G \to G'$ is a group morphism:
+- If $H \le G$, then $\phi[H] \le G'$
+- If $H \trianglelefteq G$, then $\phi[H] \trianglelefteq \phi[G]$
+- If $K \le G'$, then $\phi^{-1}[K] \le G$ 
+- If $K \trianglelefteq G'$, then $\phi^{-1}[K] \trianglelefteq G$
+
+**Def:** If $\phi:G \to G'$ is a group homomorphism, and we consider the trivial subgroup $\{e'\}\trianglelefteq G'$ , then $\phi^{-1}\{e'\} \trianglelefteq G$. This is a special subgroup and it is called the *kernel of the homomorphism* $\phi$, and denoted as $$\ker (\phi):= \phi^{-1}\{e'\} = \{g\in G \mid \phi(a) = e'\}.$$
+**Prop:** Let $\phi: G\to G'$ is a group homomorphism. Then $\phi$ is injective iff $\ker(\phi) = \{e\}$ is the trivial subgroup of $G$.
+
+**Def:** If $\phi:G \to G'$ is a group homomorphism, and we consider the trivial subgroup $G\trianglelefteq G$ , then $\phi^[G] \trianglelefteq G'$. This is a special subgroup and it is called the *image of the homomorphism* $\phi$, and denoted as $$\text{Im} (\phi):= \phi[G] = \{\phi(g)\in G' \mid g \in G\}.$$
+A group homomorphism $\phi: G \to G'$ is surjective iff $\text{Im}(\phi) = G'$ 
+
+**Def:** When a homomorphism $\phi: G \to G'$ is bijective, then we say that $\phi$ is a *group isomorphism*. We also say that $G$ and $G'$ are *isomorphic* if there's an isomorphism between them. It is denoted as $(G, \cdot, e) \cong (G', \cdot', e')$ or $G \cong G'$ when the operation an identity are clear. In the case that $G' = G$, then $\phi$ is called as an *automorphism*. 
+
+**Lemma:** 
+- If $\phi: G \to G'$ is a group isomorphism, then its inverse $\phi^{-1}: G'\to G$ is also an isomorphism.
+- If $\phi: G \to G'$ and $\psi:G'\to G''$ are group isomorphisms, then the composition $\psi \circ \phi: G \to G''$ is also an isomorphism.
+
+**Fundamental Theorem on homomorphism:** Let $G$ and $H$ be groups, $f: G \to H$ a group homomorphism, $N \trianglelefteq G$, $\rho: G \to G/N$ be the canonical group homomorphism. If $N \le \ker f$, them there exists a unique homomorphism $h: G/N \to H$ such that $f = h \circ \varphi$. Additionally, $h$ is injective iff $N= \ker f$. ^b63bfc
+```tikz
+\usepackage{tikz-cd} 
+\begin{document} 
+\begin{tikzcd}[row sep=2cm, column sep=2cm]
+G \arrow[d, two heads,"\varphi"'] \arrow[r, "f"] & H \\ G/N\arrow[ur, dashed, "h"']
+\end{tikzcd}
+\end{document}
+```
+
+
+**Noether's First Isomorphism Theorem:** If $\phi: G \to G'$ is a group homomorphism, then $\phi$ induces a group isomorphism $\overline \phi: G/\ker (\phi)\to \text{Im}(\phi)$, such that the diagram commutes:  ^ff5e58
+
+```tikz
+\usepackage{tikz-cd} 
+\begin{document} 
+\begin{tikzcd}[row sep=2cm, column sep=2cm]    
+G \arrow[d,two heads, "\rho"'] \arrow[dr, "\phi"] \\ G/\ker(\phi) \arrow[r, "\cong"'] & \mathrm{Im}(\phi)
+\end{tikzcd}
+\end{document}
+```
+
+**Cor:** Let $G$ be a group:
+- If $\phi$ is a group homomorphism with domain $G$, then $\ker(\phi) \trianglelefteq G$, then $G/\ker(\phi) \cong \text{Im}(\phi)$. 
+- If $N \trianglelefteq G$ is a normal subgroup of $G$, then $N$ is the kernel of the canonical group homomorphism $\rho: G \to G/N$.
+
+**Noether's Second Isomorphism Theorem**: Let $H, K \le G$, with $K \trianglelefteq G$. Then $H\cap K \trianglelefteq H$, $HK \le G$, and $K \trianglelefteq HK$ and we have the isomorphism: $$H /(H \cap K) \cong HK/K$$
+**Noether's Third Isomorphism Theorem:** Let $H, K \trianglelefteq G$ such that $H \le K$. Then $H \trianglelefteq K$, and $K/H \trianglelefteq G/H$ and $$\frac{G/H}{K/H} \cong G/K$$
+**Noether's Fourth Isomorphism Theorem:** Let $G$ be a group, and $H$ be a normal subgroup of $G$. There's a bijective correspondence between the set of subgroups of $G$ containing $N$ and the set of all subgroups of $G/N$. Additionally, under this correspondence normal subgroups correspond to normal subgroups.
+
+**Cayley's Theorem:** Every group is isomorphic to a subgroup of a permutation group
+
+**Obs:** Let $G$ be a cyclic group, $H$ be a group, and $f: G \to H$. The image of $f$ is the cyclic group generated by $f(a)$ where $a$ is a generator of $G$. 
+
+**Prop:** Let $G$ be a cyclic group and $f: G \to H$ be any homomorphism. There is a unique $n \in \Bbb Z$ such that $f(g) = g^n$ for all $g\in G$. Additionally, if $G$ is infinite, then $n$ is uniquely determined by $f$. In this case, we call $n$ the degree of $f$, denoted as $\deg f := n$.  ^2b7d8f
+
+**Def:** Let $G$ and $H$ be groups. Then, we can define the set of group homomorphism from $G$ to $H$ is denoted as $\text{Hom}(G, H)$. 
+
+**Def:** For any fixed abelian group $G$, there is a contravariant functor from the category of abelian groups to itself that sends each group $X$ to the group $\text{Hom}(X, G)$ of homomorphisms into $G$, and each homomorphism $f: X \to Y$ to the induced homomorphism $f^*:H(Y, G) \to\text{Hom}(X, G)$ given by  $$f^*(\varphi) = \varphi \circ f.$$
+This basically gives us a nice generalisation to [[Dual Vector Spaces|dual vector spaces and dual operators]]

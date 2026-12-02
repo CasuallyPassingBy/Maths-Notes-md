@@ -1,0 +1,35 @@
+---
+tags:
+  - ClassicalMechanics
+---
+Subjects: [[Classical Mechanics]]
+Links: [[Lagrange Equations in Classical Mechanics]], [[Variational Calculus Basics for Physics]], [[Potential Energy and Conservative Forces in Classical Mechanics]], [[Lagrange Multipliers]]
+
+Consider an arbitrary system of $N$ particles $\alpha, 1,\dots, N$ with positions $\mathbf r_\alpha$. We say that the parameters $q_1,\dots, q_n$ are a set of *generalised coordinates* for the system if each position can be expressed as a function of $q_1,\dots, q_n$ and possibly time,  $$\mathbf r_\alpha = \mathbf r_\alpha(q_1,\dots, q_n, t), \qquad [\alpha = 1,\dots, N], $$and conversely each $q_i$ can be expressed in terms of the $\mathbf r_\alpha$ and possibly time, $$q_i = q_i (\mathbf r_1,\dots, \mathbf r_N, t) \qquad [i = 1,\dots. n]. $$In addition, we require that the number of generalised coordinates, $n$, is the smallest number that allows the system to be parametrised this way. 
+
+We shall sometimes describe a set of coordinates $q_1,\dots, q_n$ as *natural* if the relations between Cartesian coordinates $\mathbf r_\alpha$ and the generalised coordinates does *not* involve the time $t$. We shall find certain convenient properties of natural coordinates. Fortunately, as the name implies, there are many problems for which the most convenient choice of coordinates is also natural.
+
+Natural coordinates are sometimes called *scleronomous*, and those that are not natural, *rheonomous*. Nonnatural coordinates are also sometimes called *forced*, since a time dependence in the relations between Cartesian and generalised coordinates is usually associated with a forced motion. 
+
+## Degrees of Freedom
+
+The number of degrees of freedom of a system is the number of coordinates that can independently varied in a small displacement, meaning, the number of independent 'directions' in which the system can move from any given initial configuration. 
+
+When the number of degrees of freedom of an $N$-particle system is three dimensions is less than $3N$, we say that the system is *constrained*. 
+
+A holonomic system has $n$ degrees of freedon and can be described by $n$ generalised coordinates $q_1,\dots, q_n$. Holonomic systems are easier to treat than nonholonomic. 
+
+**Th:** For any holonomic system, with $n$ degrees of freedom and $n$ generalised coordinates, and with the nonconstraint forces derivable from a potential energy $U(q_1,\dots, q_n, t)$, the path followed by the system is determined by the $n$ Lagrange equations $$\frac{\partial  L}{\partial q_i} = \frac d{dt} \frac{\partial L}{\partial \dot q_i} \qquad \text{for }i = 1, \dots, n, $$where $L$ is the Lagrangian $L = T-U$ and $U = U(q_1,\dots, q_n, t)$ is the total potential energy corresponding to all the forces excluding the forces of constraint. 
+
+It is essential that the nonconstraint forces at a minimum satisfy the second condition for conservatism so that they are derivable from a potential energy $\mathbf F = -\nabla U$. 
+
+# Lagrange Multipliers and Constraint Forces
+
+We have seen that we can ignore the all the forces of constraint. However, there are situations where one actually needs normal force of the track on the car to know how strong to build the track. Instead we use a larger number of coordinates and use Lagrange multipliers to handle the constraints. 
+
+We can give a similar argument to the proof of Lagrange's equations. Let us consider we are working on system that can be described using $n$ variables, but subject to one constraint, i.e., let us consider $q_1,\dots, q_n$ be our generalised coordinates, and $f(q_1,\dots, q_n) = \text{const}$ for function $f$ with continuous first derivatives.
+
+Our Lagrangian has the form $L(q_1,\dots, q_n,\dot q_1,\dots, \dot q_n)$. We see that the action integral  $$S = \int_{t_1}^{t_2} L \, dt$$is stationary when taken along the actual path followed. if we denote this path by $q_i (t)$ for $1\le i \le n$, and imagine a small displacement to a neighbouring non-stationary action path$$q_i(t) \to q_i (t) + \delta q_i (t) $$for all $1\le i \le n$, then provided the displacement is consistent with the constraint equations, the action integral is unchanged, $\delta S= 0$. we can write $\delta S$ in terms of $\delta q_i$: $$\delta S = \sum_{i = 1}^ n \int \frac{\partial L}{\partial q_i}\delta q_i + \frac{\partial L}{\partial \dot q_i} \delta\dot q_i \, dt.  $$We can integrate by parts the second term of our integral and get $$\delta S = \sum_{i = 1}^n \int \left(\frac{\partial L}{\partial q_i} -\frac{d}{dt} \frac{\partial L}{\partial \dot q_i}\right) \delta q_i \, dt =0$$for any displacements $\delta q_i$ consistent with the constraint. This last equation is only true for displacements $\delta q_i$ consistent with the constraint. Since all the points with wich are concerned satisfy $f(q_1,\dots, q_n) = \text{const}$, the displacement leaves $f(x, y)$ unchanged, so $$\delta f = \sum_{i = 1}^n \frac{\partial f}{\partial q_i}\delta q_i  = 0 $$for any displacement consistent with the constraints. Since this is zero, we can multiply it by an arbitrary function $\lambda(t)$ $-$ this is the *Lagrange multiplier* $-$ and add it to the integrand above without changing the value of the integral. Therefore $$\delta S = \sum_{i = 1}^ n \int \left(\frac{\partial L}{\partial q_i}+ \lambda \frac{\partial f}{\partial q_i}- \frac d{dt} \frac{\partial L}{\partial \dot q_i}\right)\delta q_i \, dt  = 0 $$for any displacement consistent with the constraints. 
+
+We can choose $\lambda$ it so that the coefficient of $\delta q_1$ (for example) is zero. That is, by choice of the multiplier $\lambda$, we can arrange that $$\frac{\partial L}{\partial q_1}+ \lambda \frac{\partial f}{\partial q_1}= \frac d{dt} \frac{\partial L}{\partial \dot q_1} $$along the actual path of the system. With the multiplier chosen in this way, Therefore, the other integrals are zero, and this is true for *any* choice of $\delta q_i$, with $2\le i \le n$. Therefore the coefficient of $\delta q_i$ must also be zero and we have the other modified Lagrange equations  $$\frac{\partial L}{\partial q_i}+ \lambda \frac{\partial f}{\partial q_i}= \frac d{dt} \frac{\partial L}{\partial \dot q_i}  $$for $2\le i \le n$. Meaning that, we see that $$\frac{\partial L}{\partial q_i}+ \lambda \frac{\partial f}{\partial q_i}= \frac d{dt} \frac{\partial L}{\partial \dot q_i} $$for all $i$, and since we added a new unknown function we must see remember that $$f(q_1,\dots, q_n) = \text{const.} $$
+One aspect that we must note is the role of $\lambda \dfrac{\partial f}{\partial q_i}$ in the modified Lagrange equations. Since $\dfrac{\partial L}{\partial q_i}$ is our generalised force, then $\lambda \dfrac{\partial f}{\partial q_i}$ must also be a generalised force since the rate of change of generalised momentum is the generalised force acting on it. Thus $$\lambda \frac{\partial f}{\partial q_i}$$is precisely the generalised constraint force. 

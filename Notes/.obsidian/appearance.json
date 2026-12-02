@@ -4,5 +4,6 @@
   "textFontFamily": "Calibri",
   "baseFontSize": 18,
   "baseFontSizeAction": true,
-  "enabledCssSnippets": []
+  "enabledCssSnippets": [],
+  "showRibbon": true
 }

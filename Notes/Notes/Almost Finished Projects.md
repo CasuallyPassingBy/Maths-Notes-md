@@ -1,0 +1,43 @@
+[[Interesting Stuff I Want Continue Learning]]
+
+- [ ] Cohn
+	- [ ] Appendices
+		- [x] The Bochner Integral
+		- [ ] Liftings
+		- [ ] The Banach-Tarski Paradox
+		- [ ] The Henstock-Kurzweil and McShane Integrals
+- [ ] Dummit and Foote 
+	- [ ] Galois Theory
+		- [ ] Computation of Galois Fields over $\Bbb Q$
+- [ ] Introduction to Set theory by Jech and Hrbacek
+	- [x] Sets
+	- [x] Relations, Functions, and Orderings
+	- [x] Natural numbers
+	- [x] Finite, Countable, and Uncountable sets
+	- [x] Cardinal Numbers
+	- [x] Ordinal Numbers
+	- [x] Alephs
+	- [x] The Axiom of Choice
+	- [x] Sets of Real Numbers
+	- [ ] Filters and Ultrafilters
+	- [ ] Combinatorial Set Theory
+	- [ ] Large Cardinals
+	- [ ] The Axiom of Foundation
+	- [ ] The Axiomatic Set Theory
+- [ ] Zaldivar
+	- [x] Symmetries and binary operations
+	- [x] Groups and subgroups
+	- [x] Cyclic Groups
+	- [x] Permutation groups
+	- [x] Cosets and Quotient Groups
+	- [x] Homomorphisms and Isomorphisms
+	- [x] Direct Products and Finite Abelian Groups
+	- [x] Group Actions and Frobenius Theorem
+	- [x] Cauchy and Sylow Theorems
+	- [x] Simple Groups
+	- [ ] Solvable Groups
+	- [ ] Matrix Groups
+	- [ ] Linear Representations of Finite groups
+	- [ ] Characters of finite groups
+	- [ ] Applications of Character Theory
+	- [ ] Algebraic Integers

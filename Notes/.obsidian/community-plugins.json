@@ -1,12 +1,7 @@
 [
-  "dataview",
-  "obsidian-kanban",
-  "tag-wrangler",
-  "obsidian-tagfolder",
-  "omnisearch",
   "obsidian-tikzjax",
-  "code-emitter",
+  "omnisearch",
   "vault-full-statistics",
-  "notebook-navigator",
-  "3d-graph"
+  "code-emitter",
+  "global-search-and-replace"
 ]

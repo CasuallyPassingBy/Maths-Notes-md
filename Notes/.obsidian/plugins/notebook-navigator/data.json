@@ -244,11 +244,19 @@
       "folder": true,
       "tag": false
     },
-    "Interesting Stuff I want continue Learning.md": {
+    "Journal/Yang Aran Routine.md": {
       "folder": true,
       "tag": false
     },
-    "Journal/Yang Aran Routine.md": {
+    "Annoying Questions.md": {
+      "folder": true,
+      "tag": false
+    },
+    "Almost Finished Projects.md": {
+      "folder": true,
+      "tag": false
+    },
+    "Interesting Stuff I Want Continue Learning.md": {
       "folder": true,
       "tag": false
     }
@@ -273,9 +281,9 @@
   "tagAppearances": {},
   "recentColors": [],
   "lastShownVersion": "",
-  "latestKnownRelease": "3.2.2",
-  "lastAnnouncedRelease": "3.1.2",
-  "lastReleaseCheckAt": 1783475251736,
+  "latestKnownRelease": "3.4.3",
+  "lastAnnouncedRelease": "3.3.3",
+  "lastReleaseCheckAt": 1792969862848,
   "rootFolderOrder": [],
   "rootTagOrder": []
 }

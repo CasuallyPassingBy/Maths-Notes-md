@@ -21,7 +21,7 @@ The notes in this repository encompass various branches and topics within mathem
 - Metric and Normed Spaces
 - Complex Analysis
 - Fourier Analysis
-- Functional Analysis (Pending)
+- Functional Analysis (In Progress)
 
 ### Algebra
 - Linear Algebra
@@ -36,7 +36,7 @@ The notes in this repository encompass various branches and topics within mathem
 ### Applied Mathematics
 - Numerical Analysis
 - Combinatorics (Pending)
-- Graph Thoery (Pending)
+- Graph Theory (Pending)
 - Probability Theory
 - Statistics
 - Stochastic Processes (Pending)
@@ -44,6 +44,8 @@ The notes in this repository encompass various branches and topics within mathem
 ### Advanced Topics
 - Measure Theory 
 - Algebraic Topology
+- Differential Geometry
+    - Riemannian Geometry (In Progress)
 
 ### Special Objects
 - Special Functions

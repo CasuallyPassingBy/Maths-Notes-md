@@ -1,0 +1,362 @@
+[[Central Hub]]
+[[Almost Finished Projects]]
+[[Annoying Questions]]
+
+counter of books: 21
+
+# Set Theory and Category Theory
+- Set Theory
+	- [ ] Introduction to Set theory by Jech and Hrbacek
+		- [x] Sets
+		- [x] Relations, Functions, and Orderings
+		- [x] Natural numbers
+		- [x] Finite, Countable, and Uncountable sets
+		- [x] Cardinal Numbers
+		- [x] Ordinal Numbers
+		- [x] Alephs
+		- [x] The Axiom of Choice
+		- [x] Sets of Real Numbers
+		- [ ] Filters and Ultrafilters
+		- [ ] Combinatorial Set Theory
+		- [ ] Large Cardinals
+		- [ ] The Axiom of Foundation
+		- [ ] The Axiomatic Set Theory
+	- [ ] 'Sets of Mathematics' by Lawvere
+		- [ ] Abstract Sets and Mappings
+		- [ ] Sums, monomorphisms and parts
+		- [ ] Finite Inverse Limits
+		- [ ] Colimits, epimorphisms and Axiom of choice
+		- [ ] Mapping sets and exponentials
+		- [ ] Summary of the Axioms and an example of Variable sets
+		- [ ] Consquences and uses of exponentials
+		- [ ] More on Power sets
+		- [ ] Introduction to Variable sets
+		- [ ] Models of additional variation
+- Category Theory
+	- [ ] Category theory in context by Emily Riehl
+	- [ ] Categories and Sheaves by Kashiwara and Schapira
+## Topology
+- Vietoris Hyperspace 
+	- [ ] Illanes & Nadler
+- Topology
+	- [ ] Engelking
+		- [x] Topological Spaces
+		- [ ] Operations on Topological Spaces
+			- [x] Subspaces
+			- [x] Sums
+			- [x] Products
+			- [ ] Quotients
+			- [ ] Limits
+			- [ ] Function Spaces
+		- [ ] Compact spaces
+		- [ ] Metric and metrizable spaces 
+		- [ ] Connected spaces
+		- [ ] Dimensions of topological spaces
+		- [ ] Uniform spaces and proximity spaces
+	- [ ] Tamaríz
+		- [x] Espacios topológicos
+		- [x] La cerradura, el interior, y otros operadores
+		- [x] Funciones continua y propiedades ligadas a la numberabilidad
+		- [x] Construcción de espacios topológicos a partir de espacios dados
+		- [x] Axioms de separación
+		- [ ] Espacios normales y completamente regulares
+		- [ ] Espacios compactos
+		- [ ] Espacios conexos y disconexos
+	- [ ] Baby Nagata
+	- [ ] Big Nagata
+- Algebraic Topology
+	- [x] Introduction to Topological Manifolds by Lee 
+	- [ ] Algebraic Topology by Hatcher 
+	- [ ] An Introduction to Algebraic Topology by Rotman
+- Topological Groups
+	- [ ] "Topological Groups and Related Structures" by Alexander Arhangel'skiĭ and Mikhail Tkachenko
+## Algebra
+-  Group Theory
+	- [ ] Dummit & Foote
+	- [ ] Zaldivar
+		- [x] Symmetries and binary operations
+		- [x] Groups and subgroups
+		- [x] Cyclic Groups
+		- [x] Permutation groups
+		- [x] Cosets and Quotient Groups
+		- [x] Homomorphisms and Isomorphisms
+		- [x] Direct Products and Finite Abelian Groups
+		- [x] Group Actions and Frobenius Theorem
+		- [x] Cauchy and Sylow Theorems
+		- [x] Simple Groups
+		- [x] Solvable Groups
+		- [x] Matrix Groups
+		- [ ] Linear Representations of Finite groups
+		- [ ] Characters of finite groups
+		- [ ] Applications of Character Theory
+-  Ring Theory
+	- [x] Dummit & Foote
+- Field Theory
+	- [ ] Dummit & Foote
+		- [ ] Computation of Galois Groups over $\Bbb Q$.
+	- [x] Zaldivar
+	- [ ] Origami Constructible Numbers
+	- [ ] Marked Ruler and Compass Constructible Numbers
+-  Clifford Algebra 
+	- [ ] ("An Introduction to Clifford Algebras and Spinors")
+		- [ ] Exterior Algebra and Grassmann Algebra (Orientation and Quasi-Hodge Isomorphisms)
+-  Number Theory 
+	- [ ] Niven
+		- [x] Divisibilty
+		- [x] Congruences
+		- [x] Quadratic Reciprocity
+		- [x] Some Number theoretic functions
+		- [ ] Some Diophantine Equations
+		- [ ] Farey Fractions
+		- [ ] Continued Fractions
+		- [ ] Observations about Primes distribution
+		- [ ] Algebraic numbers
+		- [ ] Partition function
+		- [ ] Density of integers sequences
+	- [ ] Rosen
+- Fermat Last Theorem:
+	- [ ] [Proof](https://www.youtube.com/watch?v=9f-hGSh8lF0)
+- Commutative algebra
+	- [ ] Atiyah & Macdonald
+- Homological Algebra
+	- [ ] Dummit & Foote
+- Linear Algebra
+	- [x] Axler
+	- [x] Friedberg
+## Analysis
+- Measure Theory
+	- [x] Cohn
+	- [x] Nelson
+	- [ ] Folland
+		- [ ] $L^p$ Spaces (Distribution functions and Weak $L^p$, and Interpolation of $L^p$ Spaces)
+		- [ ] Elements of Fourier Analysis
+		- [ ] Elements of Distribution Theory
+		- [ ] More Measures and Integrals (Hausdorff measure, self-similarity and Hausdorff dimension)
+-  Differential Geometry
+	- [x]  Introduction to Smooth Manifolds by Lee 
+	- [ ] The Geometry of Jet Bundles by D.J. Saunders
+- Riemannian Geometry
+	- [ ] Introduction to Riemannian Manifolds by Lee
+		- [x] What is Curvature?
+		- [x] Riemannian Metrics
+		- [x] Model Riemannian Manifolds
+		- [x] Connections
+		- [x] The Levi-Civita Connection
+		- [ ] Geodesics and Distance
+		- [ ] Curvature
+		- [ ] Riemannian Submanifolds
+		- [ ] The Gauss-Bonet Theorem
+		- [ ] Jacobi Fields
+		- [ ] Comparison Theory
+		- [ ] Curvature and Topology
+	- [ ] Semi-Riemannian Geometry with Applications to General Relativity by O'Niel
+	- Finsler Geometry
+		- [ ] Chen Chern
+		- [ ] Introduction to Modern Finsler Geometry by Shen and Shen
+	- Sub-Riemannian Geometry
+		- [ ] Sub-Riemannian geometry by Strichartz
+- Complex Differntial Geometry
+	- [ ] Introduction to Complex Manifolds by Lee
+-  Functional Analysis
+	- [ ] Megginson
+	- [ ] Bühler and Salamon
+		- [x] Foundations
+		- [x] Principles of Functional Analysis
+		- [ ] The Weak and Weak$^*$ Topologies
+		- [ ] Fredholm Theory
+		- [ ] Spectral Theory
+		- [ ] Unbounded Operators
+		- [ ] Semigroups of Operators
+	- [ ] Brezis
+- Variational Calculus
+	- [ ] Dacorogna
+- Banach Manifolds
+	- [ ] Fundamentals of Differential Geometry by Serge Lang
+-  Kurzweil-Henstock Integral
+	- [ ] Bartle 'A Modern Theory of Integration'
+-  Analysis on Metric Spaces
+	- [ ] 'Lectures on  Analysis on Metric Spaces' by Heinonen
+- Fourier Analiysis
+	- [x] _Fourier Analysis: An Introduction_ by Stein & Shakarchi
+- Complex Analysis
+	- [x] Paez
+	- [x] Shabat
+	- [ ] Marsden
+		- [x] Analytic Functions
+		- [x] Cauchy's Theorem
+		- [x] Series Representation of Analytic Functions
+		- [ ] Calculus of Residues
+		- [ ] Conformal Maps
+		- [ ] Further Development of the Theory
+		- [ ] Asymptotic Methods
+		- [ ] Laplace Transform and Applications
+	- [ ] Stein & Shakarchi
+- Metric and Normed Spaces
+	- [x] Monica Clapp
+- Real analysis
+	- [x] Abbot
+	- [x] Bartle
+- Vector Analysis
+	- [x] '*Cálculo diferencial de varias variables*' Paez
+	- [x] '*Cálculo integral de varias variables*' Paez
+## Differential Equations
+- Ordinary Differential Equations
+	- [ ] Vladimir Arnold
+	- [x] Boyce Di Prima (ish)
+- Partial Differential Equations
+	- [ ] Evans
+	- [ ] Folland
+## Combinatorics
+- Combinatorics
+	- [ ] Concrete Mathematics by Knuth
+- Graph Theory
+	- [ ] 'Graph Theory with Algorithms and its Applications' by Saha Ray
+	- [ ] Diestel
+	- [ ] Introduction to Graph Theory by Richard J. Trudeau
+## Probability
+- Probability Theory
+	- [x]  *Introducción a la probabilidad* Rincón
+	- [x]  *Curso Intermedio de probabilidad* Rincón
+-  Stochastic Process 
+	- [ ] Ross
+	- [ ] Rincón
+		- [x] Caminatas Aleatorias
+		- [ ] Cadenas de Markov
+		- [ ] Proceso de Poisson
+		- [ ] Cadenas de Markov a tiempo continuo
+		- [ ] Procesos de renovación y confiabilidad
+		- [ ] Martingalas
+		- [ ] Moviemiento Browniano
+		- [ ] Calculo Estocástico
+-  Stochastic Calculus
+	- [ ] Øskendal
+- Nonparamatric Statistics
+	- [ ] Gibbons
+- Parametric Statistics
+	- [x] Inferencia estadistica (Ruth)
+# Physics
+-  Classical Mechanics 
+	- [ ] [answers to taylor](https://archive.org/details/classical-mechanics-student-solutions-manual-john-r.-taylor/page/83/mode/1up)
+	- [ ] Taylor
+		- [x] Newton's Laws of Motion
+		- [x] Projectiles and Charges Particles
+		- [x] Momentum and Angular Momentum
+		- [x] Energy
+		- [x] Oscillations
+		- [x] Calculus of Variations
+		- [ ] Lagrange's Equations
+		- [ ] Two-Body Central Force-Problems
+		- [ ] Mechanics in Noninteral Frames
+		- [ ] Rotational Motion of Rigid Bodies
+		- [ ] Coupled Oscillators and Normal Modes
+		- [ ] Nonlinear Mechanics and Chaos
+		- [ ] Hamiltonian Mechanics
+		- [ ] Collision theory
+		- [ ] Special Relativity
+		- [ ] Continuum Mechanics
+- Electromagnetism
+	- [ ] DJ Griffiths
+-  Quantum Mechanics
+	- [ ] DJ Griffiths
+-  Statistical Mechanics 
+	- [ ] States of Matter Goodstein
+-  Fluid Mechanics
+- General Relativity
+	- [ ] _Spacetime and Geometry_ by Sean Carroll.
+- Gauge Theory
+	- [ ] _Mathematical Physics_ or _Mathematical Gauge Theory_ by Mark Hamilton
+# Computer Science
+- Machine Learning
+	- [ ] **_Understanding Machine Learning: From Theory to Algorithms_** by Shai Shalev-Shwartz and Shai Ben-David
+	- [ ] *Ariticial Inteligence: A modern Approach* by Russel and Norvig
+	- [ ] Deep Learning with Pytorch
+	- [ ] [Nielsen](https://neuralnetworksanddeeplearning.com/chap1.html)
+		- [x] Using neural nets to recognize handwritten digits
+		- [x] How the backpropagation algorithm works
+		- [ ] Improving the way neural networks learn
+		- [ ] A visual proof that neural nets can compute any function
+		- [ ] Why are deep neural networks hard to train
+		- [ ] Deep learning
+- Algorithms and Data Structures 
+	- [ ] Cormen
+-  Theory of Computation
+	- [x] Sipser
+	- [x] Kozen
+	- [ ] [Lillian Lee's aritcle](https://arxiv.org/pdf/cs/0112018)
+	- [ ] Lecture Notes on the Lambda Calculus
+	- [ ] [Prat Parsing](https://matklad.github.io/2020/04/13/simple-but-powerful-pratt-parsing.html)
+	- [ ] [ZigZag Product](https://www.math.purdue.edu/~sahay5/2020-02-27_UR_combinatorics.pdf)
+- Digital Circuits
+	- [ ] _Digital Design and Computer Architecture_ — Harris & Harris
+		- [ ] Chapter 1
+		- [x] Chapter 2
+		- [ ] Chapter 3
+		- [ ] Chapter 4
+		- [ ] Chapter 5
+		- [ ] Chapter 6
+		- [ ] Chapter 7
+		- [ ] Chapter 8
+		- [ ] Chapter 9 (online supplement)
+-  Numerical Analysis
+	- [ ] Burden
+		- [x] Error Analysis
+		- [x] Solutions of Equations in One Variable
+		- [ ] Interpolation and Polynomial Approximations
+			- [ ] Parametric Curves
+		- [ ] Numerical Differentiation and Integration
+		- [ ] Initial Value Problems for ODE
+		- [ ] Direct Methods for Solving Linear Systems
+		- [ ] Iterative Techniques in Matrix Algebra
+		- [ ] Approximation Theory
+		- [ ] Approximating Eigenvalues
+		- [ ] Numerical Solutions of Nonlinear systems of Equations
+		- [ ] Boundary-Value Problems for ODE
+		- [ ] Numerical Solutions to PDE
+	- [ ] [CORDIC Algorithm](https://www.youtube.com/watch?v=bre7MVlxq7o)
+- Information theory
+	- [ ] Cover & Thomas
+- GNNs
+	- [x] Diseño de Redes Neuronales en Grafos y su Aplicación en Neurociencias
+
+## Other
+- [ ] Finite Operator Calculus (Finite Operator Calculus.pdf)
+- [ ] Umbral Calculus (Pure and Applied Mathematics 111)
+- [ ] Nonstandard Analysis: Theory and Applications by Henson
+- Game Theory
+
+# Millennium Prize Problems
+- [ ] Riemann Hypothesis
+- [ ] Poincaré Conjecture
+- [x] P vs NP
+- [ ] Hodge Conjecture
+- [ ] Birch and Swinnerton-Dyer Conjecture
+- [ ] Navier–Stokes existence and smoothness
+- [ ] Yang–Mills existence and mass gap
+
+# Projects
+- [x] Chess
+- [ ] Brownian Motion & Diffusion
+	- [x] Write up
+	- [ ] Github
+		- [ ] README
+		- [ ] Organisation
+- [ ] Black-Scholes equations
+	- [x] Github
+		- [x] Write up
+	- [ ] Simulations
+- [ ] Higgs-Boson Detection
+	- [x] Write up
+	- [ ] Github
+		- [ ] README
+		- [ ] Organisation
+- [ ] Article on Surface Area
+	- [x] Exterior Algebra
+	- [ ] Integrals and calculus
+- [ ] NumAlgoJulia
+- [ ] Black Hole Simulation
+- [ ] Neural Networks with Nielsen
+- [ ] Upbringing of a Mage
+- [ ] Lennard–Jones liquid–vapor model
+- [ ] Pokemon Bot 
+	- [ ] [first dataset](https://www.kaggle.com/datasets/patelris/pokemon-dataset-with-stats-and-types)
+- [x] De Rham Cohomology Talk

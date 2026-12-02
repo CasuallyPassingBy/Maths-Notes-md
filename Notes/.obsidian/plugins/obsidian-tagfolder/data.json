@@ -5,6 +5,7 @@
   "ignoreTags": "",
   "hideOnRootTags": "",
   "sortType": "DISPNAME_ASC",
+  "sortExactFirst": false,
   "sortTypeTag": "ITEMS_DESC",
   "expandLimit": 0,
   "disableNestedTags": false,
@@ -19,10 +20,25 @@
   "tagInfo": "pininfo.md",
   "mergeRedundantCombination": false,
   "useVirtualTag": false,
+  "useFrontmatterTagsForNewNotes": false,
   "doNotSimplifyTags": false,
   "overrideTagClicking": false,
   "useMultiPaneList": false,
   "archiveTags": "",
   "disableNarrowingDown": false,
-  "expandUntaggedToRoot": false
+  "expandUntaggedToRoot": false,
+  "disableDragging": false,
+  "linkConfig": {
+    "incoming": {
+      "enabled": true,
+      "key": ""
+    },
+    "outgoing": {
+      "enabled": true,
+      "key": ""
+    }
+  },
+  "linkShowOnlyFDR": true,
+  "linkCombineOtherTree": true,
+  "showListIn": ""
 }
