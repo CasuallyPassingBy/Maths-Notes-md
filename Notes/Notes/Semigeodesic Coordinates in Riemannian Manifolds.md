@@ -24,3 +24,6 @@ Links: [[Local Distance Functions on Riemannian Manifolds]], [[The Levi-Civita C
   \Gamma^\gamma_{\alpha\beta} &= \widehat \Gamma^\gamma_{\alpha\beta},
   \end{align*} $$where for each fixed value of $x^n$ , the quantities $\widehat\Gamma^\gamma_{\alpha\beta}$ are the Christoffel symbols in $(x^\alpha)$ coordinates for the induced metric $\hat g$ on the level set $x^n = \text{constant}$. 
 
+**Example (Fermi Coordinates for a Hypersurface):** Suppose $P$ is an embedded hypersurface in a Riemannian manifold $(M,g )$, and let $(x^1, \dots, x^{n-1}, v)$ be any Fermi coordinates for $P$ on an open subset $U\subseteq M$. In this case, the function $r$ is just $r(x, v) = |v|$, so $v$ is a local distance function from $U\setminus P$. We see that there is a neighbouhood $U_0$ of $P$ on which $|v|$ is equal to the distance from $P$. Moreover, reduces to $\partial_r = \pm \partial/\partial_v$, which is equal to $\text{grad }|v|$, so the Fermi coordinates for a hypersurface are autmaitcally semigeodesic coordinates.
+
+**Example (Boundary Normal Coordinates):** 

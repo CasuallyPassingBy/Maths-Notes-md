@@ -51,6 +51,16 @@
               "icon": "lucide-file",
               "title": "Semigeodesic Coordinates in Riemannian Manifolds"
             }
+          },
+          {
+            "id": "7eb5ae5629e26e69",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
           }
         ],
         "currentTab": 2
@@ -232,14 +242,14 @@
   },
   "active": "fd09664df8c43621",
   "lastOpenFiles": [
-    "Notes/Tubular Neighbourhoods on Riemannian Manifolds.md",
-    "Notes/Semigeodesic Coordinates in Riemannian Manifolds.md",
     "Notes/Interesting Stuff I Want Continue Learning.md",
+    "Notes/Yang Aran V2 Routine.md",
+    "Notes/Semigeodesic Coordinates in Riemannian Manifolds.md",
+    "Notes/Tubular Neighbourhoods on Riemannian Manifolds.md",
     "Notes/Riemannian Geometry.md",
     "Notes/Complete Riemannian Manifolds.md",
     "Notes/Local Distance Functions on Riemannian Manifolds.md",
     "Notes/Minimizing Curves and Geodesics on Riemannian Manifolds.md",
-    "Notes/Yang Aran V2 Routine.md",
     "Notes/Uniformly Integrable Families of Functions.md",
     "Notes/Weak Topology on the Space of Radon Measures.md",
     "Notes/Functional Analysis.md",
