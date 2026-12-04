@@ -50,6 +50,8 @@ The Euclidean connection on $\Bbb R^n$ has a very nice property with repesct to 
 
 **Naturality of Geodesics:** Suppose $(M, g)$ and $(\widetilde M, \widetilde g)$ are Riemannian or pseudo-Riemannian manifolds with or without boundary, and $\varphi: M \to\widetilde M$ is a local isometry. If $\gamma$ is a geodesic in $M,$ then $\varphi\circ\gamma$ is a geodesic in $\widetilde M$. 
 
+**Prop:** Suppose $M$ is an nonempty connected Riemannian $1$-manifold. If $M$ is noncompact, then it is isometric to an open interval in $\Bbb R$ with the Euclidean metric, while if it is compact, it is isometric to a circle $\Bbb S^1(R)$ with its induced metric for some $R>0$.
+
 **Prop:** Suppose $(M, g)$ is a Riemannian or psuedo-Riemannian manifold. The connection induced on each tensor field by the Levi-Civita connection is compatible with the induced inner product on tensors, in the sense that$$X\langle F,G\rangle = \langle \nabla_X F, G\rangle + \langle F, \nabla_X G\rangle$$for every vector field $X$ and every pair of smooth tensor fields $F, G\in \Gamma\left(T^{(k, l)} TM\right)$.
 
 **Prop:** Let $(M, g)$ be an oriented Riemannian manifold. The Riemannian volume form of $g$ is parallel with respect to the Levi-Civita connection.
