@@ -5,7 +5,7 @@ Welcome to my comprehensive collection of mathematics notes! This repository con
 # Overview
 The notes in this repository encompass various branches and topics within mathematics. Whether you're studying for exams, working on assignments, or exploring mathematical concepts, these notes are structured to support your learning journey.
 
-<img width="815" height="891" alt="image" src="https://github.com/user-attachments/assets/c570d43b-333f-4fd7-90a5-abd976dce6e4" />
+<img width="994" height="911" alt="image" src="https://github.com/user-attachments/assets/a7f12c18-7fa6-4029-a418-1c61544b9fce" />
 
 
 ## Table of Contents
