@@ -64,3 +64,5 @@ A conformal equivalence between $\Bbb R^n$ and $\Bbb S^n(\Bbb R)$ minus a point 
 **Th:** We see that $\text{Iso}(\Bbb S^n(R), \mathring g_R) = \text O(n+1)$. We see that for each point $p\in \Bbb S^n(R)$, the isotropy group at $p$ is a subgroup isomorphic to $\text O(n)$. 
 
 **Th:** If $U$ is an open subset of $\Bbb S^n(R)$, and $\varphi: U \to \Bbb S^n(R)$ is a local isometry, then $\varphi$ is the restriction to $U$ of an element of $\text O(n+1)$. 
+
+**Prop:** Let $n\in \Bbb N^+$ and $R>0$. We see that the Riemannian distance between any two points $p, q$ in $\Bbb S^n(R)$ with the round metric is given by $$d_{\mathring g_R}(p, q) = R \arccos\left(\frac{\langle p, q\rangle}{R^2}\right), $$where $\langle\cdot,\cdot \rangle$ is the Euclidean inner product in $\Bbb R^{n+1}$. We see that the metric space $(\Bbb S^n(R), d_{\mathring g_R})$ has diameter $\pi R$.
