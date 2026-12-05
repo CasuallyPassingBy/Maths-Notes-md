@@ -3,5 +3,8 @@
   "omnisearch",
   "vault-full-statistics",
   "code-emitter",
-  "global-search-and-replace"
+  "global-search-and-replace",
+  "tag-wrangler",
+  "obsidian-tagfolder",
+  "obsidian-kanban"
 ]

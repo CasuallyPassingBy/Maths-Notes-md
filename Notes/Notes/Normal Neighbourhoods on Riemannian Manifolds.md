@@ -70,10 +70,16 @@ This is because of the correspondence betweeen the metric balls, and geodesic ba
 
 **Th:** Every Riemannian geodesic is locally minimizing.
 
-**Def:** Given a Riemannian manifold without boundary, for each point $p\in M$ we define the *injectivity radius of $M$ at $p$,* denoted $\text{inj}(p)$, to be the supremum of all $a>0$ such that $\exp_p$ is a diffeomorphism from $B_a(0) \subseteq T_p M$ onto its image. If there is no upper bound to the radii of such balls, thne we set $\text{inj}(p) = \infty$. Then we define the *injectivity radius of $M$*, denoted by $\text{inj}(M)$, to be the infimum of $\text{inj}(p)$ as $p$ ranges over points of $M$. It can be zero, positive, or infinite.
+**Def:** Given a Riemannian manifold without boundary, for each point $p\in M$ we define the *injectivity radius of $M$ at $p$,* denoted $\text{inj}(p)$, to be the supremum of all $a>0$ such that $\exp_p$ is a diffeomorphism from $B_a(0) \subseteq T_p M$ onto its image. If there is no upper bound to the radii of such balls, thne we set $\text{inj}(p) = \infty$. Then we define the *injectivity radius of $M$*, denoted by $\text{inj}(M)$, to be the infimum of $\text{inj}(p)$ as $p$ ranges over points of $M$. It can be zero, positive, or infinite. ^dc2f8d
 
 **Lemma:** If $(M, g)$ is a compact Riemannian manifold without boundary, then $\text{inj}(M)$ is positive.
+
+**Prop:** If $(M, g)$ is a connected Riemannian manifold and $M$ has a positive or infinite injectity radius, then it is [[Complete Riemannian Manifolds|complete]]. 
 
 **Def:** Let $(M, g)$ be a Riemannian manifold. A subset $U\subseteq M$ is siad to be *geodesically convex* if for each $p, q\in U$, there is a unique minimizing geodesic segment from $p$ to $q$ in $M$, and the image of the geodesic lies entirely on $U$.
 
 **Th:** Let $(M, g)$ be a Riemannian manifold. For each $p\in M$, there exists $\varepsilon_0>0$ such that every geodesic ball centered at $p$ of radius less than or equal to $\varepsilon_0$ is geodesically convex.
+
+**Def:** Suppose $(M, g)$ is a Riemannian manifold. For each $x\in M$, define the *convexity radius of $M$ at $x$*, denoted by $\text{conv}(x)$, to be the supremum of all $\varepsilon>0$ such that there is a geodeiscally convex ball if radius $\varepsilon$ centered at $x$.
+
+**Prop:** Suppose $(M, g)$ is a Riemannian manifold. We see that $\text{conv}(x)$ is a continuous funciton of $x$.

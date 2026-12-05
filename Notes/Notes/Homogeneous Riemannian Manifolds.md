@@ -5,7 +5,7 @@ tags:
 Subjects: [[Riemannian Geometry]]
 Links: [[Homogeneous Spaces]], [[Riemannian Metrics on Smooth Manifolds|Riemannian Manifolds]], [[Representations of Groups]], [[Group Actions]], [[Invariant Riemannian Metrics on Lie Groups]], [[Classification of Low Dimensional Manifolds]]
 
-**Def:** Let $(M, g)$ be a Riemannian manifold. We say that $(M, g)$ is a *homogeneous Riemannian manifold* if $\text{Iso}(M, g)$ acts transitively on $M$, which is to say that for each pair of points $p, q\in M$, there is an isometry $\varphi: M\to M$ such that $\varphi(p) =q$. 
+**Def:** Let $(M, g)$ be a Riemannian manifold. We say that $(M, g)$ is a *homogeneous Riemannian manifold* if $\text{Iso}(M, g)$ acts transitively on $M$, which is to say that for each pair of points ${p, q\in M}$, there is an isometry $\varphi: M\to M$ such that $\varphi(p) =q$. 
 
 **Obs:** The isometry group does more than just act on $M$ itself. For every $\varphi\in\text{Iso}(M, g)$, the global differential $d\varphi$ maps $TM$ to itself and restricts to a linear isometry ${d\varphi_p: T_p M \to T_{\varphi(p)} M}$ for each $p\in M$. 
 
@@ -26,6 +26,8 @@ The model Riemannian manifolds are:
 - [[Spheres in Rn]]
 - [[Hyperbolic Spaces]]
 These spaces are frame-homogeneous.
+
+**Prop:** If $(M, g)$ is a homogeneous connected Riemannian manifold, then $M$ is [[Complete Riemannian Manifolds|complete]]. 
 
 # Other Homogeneous Riemannian Manifolds
 

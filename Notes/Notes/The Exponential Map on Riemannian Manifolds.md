@@ -37,3 +37,5 @@ where $\mathcal E_p\subseteq T_p M$ and $\widetilde{\mathcal E}_{\varphi(p)}\sub
 
 **Th:** Suppose $M$ is a connected $n$-dimensional Riemannian manifold, and $G$ is a Lie group acting isometrically and effectively on $M$. Then $$\dim G \le \frac{n(n+1)}{2}.$$ 
 **Th:** Let $G$ be a Lie group and $\frak g$ its Lie algebra. Suppose $g$ is a bi-invariant metric on $G$, and $\nabla$ be its [[The Levi-Civita Connection on Riemannian Manifolds|Levi-Civita connection]]. We see that if $X$ and $Y$ are left-invariant vector fields, then $$\nabla_XY  = \frac12[X, Y].$$Additionally, the geodesics of $g$ starting at the identity are exactly the one-paramenter subgroups. We see that the restricted [[The Exponential Map on Riemannian Manifolds|exponential of Riemannian manifolds]] at the identity coincides with the [[The Exponential Map on Lie Groups|Lie group exponential]] $\exp^G:\mathfrak g\to G$.
+
+**Prop:** If $G$ is a connected compact Lie group, then the [[The Exponential Map on Lie Groups|Lie group exponential]] map of $G$ is surjective. 

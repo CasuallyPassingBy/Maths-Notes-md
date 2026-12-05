@@ -29,3 +29,17 @@ Links: [[Geodesics and Parallel Transport on Smooth Manifolds]], [[The Levi-Civi
 **Prop:** Suppose $(M, g)$ is a complete, connected Riemannian manifold, and $p, q\in M$. every path-homotopy class of paths from $p$ to $q$ contains a geodesic segment $\gamma$ that minimizes length among all admissible curves in the same path-homotopy class. 
 
 **Prop:** Suppose $(M, g)$ is a complete, connected Riemannian manifold, $S\subseteq M$ is closed subset, and $f:M \to \Bbb R$ is a continuous function such that $f^{-1}\{0\} = S$ and $f$ is smooth with unit gradient on $M \setminus S$. Then $f(x) = d_g(x, S)$ for all $x\in M$. 
+
+**Prop:** Suppose $(M, g)$ is a connected Riemannian manifold, $P\subseteq M$ is a connected embedded submanifold, and $\hat g$ is the induced Riemannian metric on $P$. We know the folliwing.
+- $d_\hat g(p, q) \ge d_g(p, q)$ for $p, q\in P$.
+- If $(M, g)$ is complete and $P$ is closed in $M$, the $(P, \hat g)$ is complete.
+- It is possible for $P$ not be closed in $M$, but still be a complete embedded submanifold, contrary to metric spaces.
+
+**Prop:** Let $(M, g)$ be a connected Riemannian manifold.
+- Suppose there exists $\delta>0$ such that for each $p\in M$, every maximal unit-speed geodesic starting at $p$ is defined at least on an interval of the form $(-\delta, \delta)$. Then $M$ is complete.
+- If $M$ has a positive or infinite [[Normal Neighbourhoods on Riemannian Manifolds#^dc2f8d|injectivity radius]], then it is complete.
+- If $M$ is [[Homogeneous Riemannian Manifolds|homogeneous]], then it is complete. 
+
+**Prop:** Let $(M, g)$ be a connected Riemannian manifold.
+- $M$ is complete iff the compact subsets of $M$ are exactly the closed and bounded ones.
+- $M$ is compact iff it is complete and bounded.

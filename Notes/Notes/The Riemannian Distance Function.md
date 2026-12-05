@@ -67,4 +67,6 @@ As a consequence of this theorem, all of the terminology of metric spaces can be
 
 **Cor:** Every connected smooth manifold admits a complete Riemannian metric.
 
-**Prop:** Suppose $(M, g)$ is a Riemannian manifold. There is a distance function $d$ on $M$ that induces the given topology and restricts to the Riemannian distance function on each component of $M$. 
+**Prop:** Suppose $(M, g)$ is a Riemannian manifold. There is a distance function $d$ on $M$ that induces the given topology and restricts to the Riemannian distance function on each component of $M$.
+
+**Prop:** Let $(M, g)$ be a connected Riemannian manifold. We see that if $\gamma: (-\varepsilon, \varepsilon) \to M$ is any smooth curve, then$$\|\gamma'(0)\|_g = \lim_{t\to 0⁺} \frac{d_g(\gamma(0),\gamma(t))}{t}.$$Additionally, we see that if $g$ and $\widetilde g$ are two Riemannian metrics on $M$ such that ${d_g(p, q) = d_\tilde g(p,q)}$ for all $p, q\in M$, then $g = \tilde g$. 

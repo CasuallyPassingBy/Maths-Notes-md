@@ -16,7 +16,7 @@ If $(x_k)$ is a Cauchy sequence with a convergent subsequence then $(x_k)$ is co
 
 A metric space $X$ is ********complete,******** if every Cauchy sequence in $X$ converges in $X$. A normed space is complete with the metric induced by its norm then it is called a **Banach space**. Similarly, if a normed algebra is complete with the metric induced by its norm then it is called a **Banach algebra**.
 
-**Def:** A Banach algebra is a pair consisting of a Banach space $(A, \|\cdot \|)$ and a bilinear map $A \times A \to A: (a,b) \mapsto ab$, called the *product*, that is associative, and satisfies the inequality $$\|ab\| \le \|a\|\|b\| $$for all $a, b\in A$. A Banach algebra $A$ is called *commutative* if $ab = ba$ for all $a,b\in A$. It is called *unital* if there exists an element $1\in A$ such that $1a = a1 = a$ for all $a\in A$.  An element $a\in A$ of an unital Banach algebra $A$ is called invertible if there exists an element $b\in A$ such that $ba = ab = 1$. The element $b$, if it exists, is uniquely determined by $a$, is called the inverse of $a$, and is denoted by $a^{-1}:= b$. The invertible elements from a group $G\subseteq A$.
+**Def:** A Banach algebra is a pair consisting of a Banach space $(A, \|\cdot \|)$ and a bilinear map $A \times A \to A: (a,b) \mapsto ab$, called the *product*, that is associative, and satisfies the inequality $$\|ab\| \le \|a\|\|b\| $$for all $a, b\in A$. A Banach algebra $A$ is called *commutative* if $ab = ba$ for all $a,b\in A$. It is called *unital* if there exists an element $1\in A$ such that $1a = a1 = a$ for all $a\in A$.  An element $a\in A$ of an unital Banach algebra $A$ is called invertible if there exists an element $b\in A$ such that ${ba = ab = 1}$. The element $b$, if it exists, is uniquely determined by $a$, is called the inverse of $a$, and is denoted by $a^{-1}:= b$. The invertible elements from a group $G\subseteq A$.
 
 If there’s an equivalence $\phi: X \to Y$ between to metric spaces $X$ and $Y$, then $X$ is complete iff $Y$ is complete.
 
@@ -38,7 +38,6 @@ We can prove that $\ell^p$ is a Banach space for $1\le p<\infty$.
 
 ### Cantor Intersection Theorem
 Let $X$ be a metric space, the following are equivalent:
-
 - $X$ is complete
 - If $\{ F_n \mid n \in \Bbb N\}$ is a decreasing sequence of nonempty closed sets  then $\bigcap\limits_{n \in \Bbb N}F_n\ne \varnothing$, if we have that $(\text{diam}(F_n))$ tends to $0$ in $\Bbb R$, then $\bigcap\limits_{n \in \Bbb N}F_n$ has only one point
 

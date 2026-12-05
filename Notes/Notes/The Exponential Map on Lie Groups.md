@@ -61,6 +61,8 @@ G\arrow[r, "\Phi"'] & H.
 
 **Prop:** Let $G$ be a Lie group. Every continuous homomorphism $\gamma: \Bbb R \to G$ is smooth.
 
+**Prop:** If $G$ is a connected compact Lie group, then the Lie group exponential map of $G$ is surjective. 
+
 # The Closed Subgroup Theorem
 
 **Prop:** Let $G$ be a Lie group and let $\frak g$ be its Lie algebra. For any $X, Y\in \frak g$, there is a smooth function $Z: (-\varepsilon, \varepsilon) \to \frak g$ for some $\varepsilon> 0$ such that the following identity holds for all $t\in (-\varepsilon, \varepsilon)$: $$(\exp(tX))(\exp(tY)) = \exp\left(t(X+Y)+ \frac12t^2[X, Y] +t^3 Z(t)\right). $$
