@@ -17,5 +17,3 @@ Links: [[Vector Fields on Smooth Manifolds]], [[Lie Algebras]], [[The Levi-Civit
 **Prop:** Let $K\subseteq \mathfrak X(\Bbb R^n)$ denote the Lie algebra of Killing vector fields with respect to the Euclidean metric. Then we see that a vector field is a Killing vector field iff $$\frac{\partial V^i}{\partial x^ j}+ \frac{\partial V^j}{\partial x^i} = 0.$$This means that the following vector fields form a basis for $K$: $$\frac{\partial}{\partial x^i}, \quad 1 \le i \le n; \qquad x^i\frac{\partial}{\partial x^j}- x^j\frac{\partial}{\partial x^i}, \quad 1\le i < j \le n. $$These vector fields represent translation, and rotations. If we consider $K_0\subseteq K$ denote the subspace consisting of fields that vanish at the origin. Then the map $$V \mapsto \left(\frac{\partial V^i}{\partial x^j}(0)\right) $$is an injective linear map from $K_0$ to $\mathfrak{so}(n)$. 
 
 **Prop:** We see that $X$ is a Killing vector field iff the covariant $2$-tensor field $(\nabla X)^\flat$ is antisymmetric.
-
-**Obs:** We see that 

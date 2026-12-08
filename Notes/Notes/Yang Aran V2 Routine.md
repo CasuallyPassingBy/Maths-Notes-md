@@ -15,7 +15,6 @@ Equipment: Dumbbells and a yoga mat. Rest 60–90 seconds between sets.
 | Friday | Light Glute Activation & Gentle Stretch | Blood flow without exhausting joints |
 | Sat / Sun | Rest & Long Walks | Full muscular recovery |
 Monday: Lower Body A (Glute & Side-Hip Focus)
-All floor exercises are grouped first so you only transition to standing once.
  * Dumbbell Glute Bridges (Floor): 3 sets of 12–15 reps.
    * Guardrail: Tuck your pelvis slightly (flatten your lower back into the mat) before lifting. Push through your heels and stop when your hips align with your knees—don't overarch your lower back at the top.
  * Side-Lying Clamshells or Leg Raises (Floor): 3 sets of 15 reps per side.

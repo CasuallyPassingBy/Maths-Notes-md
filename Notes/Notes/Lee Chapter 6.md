@@ -10,7 +10,6 @@ kanban-plugin: basic
 - [ ] 7
 - [ ] 8
 - [ ] 9
-- [ ] 14
 - [ ] 15
 - [ ] 16
 - [ ] 17
@@ -35,6 +34,7 @@ kanban-plugin: basic
 - [ ] 3
 - [ ] 5<br>b)<br>c)<br>d)
 - [ ] 12<br>d)
+- [ ] 14
 
 
 ## Complete
