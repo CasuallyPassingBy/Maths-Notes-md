@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -226,13 +226,14 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "60d7f0a89a56d295",
+  "active": "049665d76ca83ead",
   "lastOpenFiles": [
+    "Notes/Yang Aran V2 Routine.md",
     "Journal/Voice Training Warm Ups.md",
+    "Notes/Lee Chapter 6.md",
     "Notes/Killing Vector Fields.md",
     "Notes/The Exponential Map on Lie Groups.md",
     "Notes/Complete Riemannian Manifolds.md",
-    "Notes/Lee Chapter 6.md",
     "Notes/Hyperbolic Spaces.md",
     "Notes/Compactness in Metric Spaces.md",
     "Notes/Normal Neighbourhoods on Riemannian Manifolds.md",
@@ -247,7 +248,6 @@
     "Kanban/Lee Chapter 6.md",
     "Kanban/Untitled Kanban.md",
     "Kanban",
-    "Notes/Yang Aran V2 Routine.md",
     "Notes/Spheres in Rn.md",
     "Notes/Local Distance Functions on Riemannian Manifolds.md",
     "Notes/Interesting Stuff I Want Continue Learning.md",
