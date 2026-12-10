@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -226,11 +226,11 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "049665d76ca83ead",
+  "active": "60d7f0a89a56d295",
   "lastOpenFiles": [
-    "Notes/Yang Aran V2 Routine.md",
-    "Journal/Voice Training Warm Ups.md",
     "Notes/Lee Chapter 6.md",
+    "Journal/Voice Training Warm Ups.md",
+    "Notes/Yang Aran V2 Routine.md",
     "Notes/Killing Vector Fields.md",
     "Notes/The Exponential Map on Lie Groups.md",
     "Notes/Complete Riemannian Manifolds.md",

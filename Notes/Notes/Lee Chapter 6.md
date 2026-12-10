@@ -7,7 +7,6 @@ kanban-plugin: basic
 ## Pending
 
 - [ ] 6
-- [ ] 7
 - [ ] 8
 - [ ] 9
 - [ ] 15
@@ -33,7 +32,7 @@ kanban-plugin: basic
 
 - [ ] 3
 - [ ] 5<br>b)<br>c)<br>d)
-- [ ] 12<br>d)
+- [ ] 7<br>a)<br>c)<br>d)<br>e)<br>f)
 - [ ] 14
 
 
@@ -45,6 +44,7 @@ kanban-plugin: basic
 - [ ] 4
 - [x] 10
 - [x] 11
+- [x] 12
 - [x] 13
 
 
