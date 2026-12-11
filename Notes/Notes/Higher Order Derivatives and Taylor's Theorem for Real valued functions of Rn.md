@@ -71,8 +71,7 @@ where
 
 $$ R_{f, N-1}(h) = \sum_{|\alpha| =N} \frac{h^\alpha}{\alpha!} \partial^\alpha f({x_0+\theta h)} $$
 
-**********Def:********** Let $g :N\subseteq\Bbb R^n\to \Bbb R$ and $g^*:M\subseteq\Bbb R^n \to\Bbb R$ be two functions, whose open domains contain $\bf 0$. We say that $g$ and $g^*$ ****************_closely approximate each other to the $k$th degree near $\mathbf 0$_ if there is a function $\eta:M\cap N \to \Bbb R$ such that:
-
+**Def:** Let $g :N\subseteq\Bbb R^n\to \Bbb R$ and $g^*:M\subseteq\Bbb R^n \to\Bbb R$ be two functions, whose open domains contain $\bf 0$. We say that $g$ and $g^*$ ****************_closely approximate each other to the $k$th degree near $\mathbf 0$_ if there is a function $\eta:M\cap N \to \Bbb R$ such that:
 $$ g(h) - g^*(h) = \|h\|^k \eta( h) \quad h \in M\cap N $$
 
 and $\lim_{{h\to \mathbf0}}\eta(h) =0$

@@ -9,7 +9,6 @@ Links: [[Normal and Hermitian Operators]], [[Adjoint Operators and Matrices]]
 **Def:** Let $V$ be a dimensional inner product space over a field $\mathbb F$, and ${T \in \mathcal L(V)}$. If $\|Tv\| =\|v\|$ for all $v \in V$, then $T$ is an **isometry**. We call $T$ a **unitary operator** if $\mathbb {F=C}$ and an **orthogonal operator** if ${\mathbb {F= R}}$. In infinite dimensional vector spaces, if the operator that preserves norms, and is surjective, then it is an **isometry.**
 
 ********Th:******** Let $T$ be linear operator on a finite dimensional inner product space $V$. Then following statements are equivalent:
-
 - $T^* T=I$
 - $T T^*=I$
 - $\langle Tu, Tv\rangle = \langle u, v\rangle$ for all $u, v \in V$
@@ -22,6 +21,8 @@ Links: [[Normal and Hermitian Operators]], [[Adjoint Operators and Matrices]]
 ********Cor:******** Let $T$ be linear operator on a finite dimensional real inner product space $V$. Then $V$ has an orthonormal basis of eigenvectors of $T$ with corresponding eigenvalues of absolute value $1$ iff $T$ is orthogonal and self-adjoint.
 
 ********Cor:******** Let $T$ be linear operator on a finite dimensional complex inner product space $V$. Then $V$ has an orthonormal basis of eigenvectors of $T$ with corresponding eigenvalues of absolute value $1$ iff $T$ is unitary.
+
+**Prop:** Suppose $V$ and $W$ are finite-dimensional real inner product spaces of the same dimension, and $F:V \to W$ is any map that preserved the origin and all distances: $F(0) = 0$ and $\|F(x) - F(y)\|_W = \|x-y\|_V$ for all $x, y\in V$. Then $F$ is a linear isometry. 
 
 ### Partial Isometries
 **Def:** Let $V$ be a finite dimensional inner product space. A linear operator $U$ on $V$ is called a **partial isometry** if there exists a subspace $W$ of $V$ such that $\|U(w)\| =\|w\|$ for all $w \in W$, and $U(v) =0$ for $v \in W^\bot$. This doesn’t imply that $W$ is $U-$invariant.

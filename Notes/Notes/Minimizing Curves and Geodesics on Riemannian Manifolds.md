@@ -3,7 +3,7 @@ tags:
   - RiemannianGeometry
 ---
 Subjects: [[Riemannian Geometry]], [[Variational Calculus]]
-Links: [[Geodesics and Parallel Transport on Smooth Manifolds]], [[The Levi-Civita Connection on Riemannian Manifolds]], [[The Exponential Map on Riemannian Manifolds]], [[Normal Neighbourhoods on Riemannian Manifolds]]
+Links: [[Geodesics and Parallel Transport on Smooth Manifolds]], [[The Levi-Civita Connection on Riemannian Manifolds]], [[The Exponential Map on Riemannian Manifolds]], [[Normal Neighbourhoods on Riemannian Manifolds]], [[Riemannian Metrics on Smooth Manifolds]]
 
 **Def:** Let $(M, g)$ be a Riemannian manifold. An admissible curve $\gamma$ in $M$ is said to be a *minimizing curve* if $L_g(\gamma)\le L_g(\tilde\gamma)$ for every admissible curve $\tilde\gamma$ with the same endpoints.
 
@@ -60,4 +60,5 @@ If $V$ is a piecewise smooth vector field along $\Gamma$, we can compute the cov
 - $S_c(p) = S_M(p, c) := \exp_p[\partial B_c(0)]$.
 This is because of the correspondence betweeen the metric balls, and geodesic balls. 
 
-**Th:** Every Riemannian geodesic is locally minimizing.
+**Lemma:** Let $(M, g)$ be a Riemennian manifolds, and let $p\in M$ and $v, w\in T_p M$, then $$\lim_{t \to 0} \frac{d_g(\exp_p tv, \exp_p tw)}{t} = \|v-w\|_g. $$
+**Myers-Steenrod Lemma:** Suppose $(M,g )$ and $(\widetilde M, \tilde g)$ are connected Riemannian manifolds, and ${\varphi: M \to\widetilde M}$ is a surjective metric isometry. Then $\varphi$ is a smooth Riemannian isometry. 
