@@ -15,10 +15,9 @@ Suppose that $\gamma$ is an admissible curve and $(a_0, \dots, a_k)$ is an admis
 
 **Def:** If $\gamma: I \to M$ is a smooth curve, we define a *reparametrization of $\gamma$* to be a curve of $\tilde \gamma := \gamma \circ \varphi: I'\to M$, where $I'\subseteq \Bbb R$ is another interval and $\varphi: I'\to I$ is a diffeomorphism. Because intervals are connected, $\varphi$ is strictly increasing or strictly decreasing on $I'$. We say that $\tilde \gamma$ is a *forward reparametrization* if $\varphi$ is increasing, and a *backward reparametrization* if it is decreasing. 
 
-**Def:** for an admissible curve $\gamma:[a,b]\to M$, we define a *reparametrization* of $\gamma$ a little bit more broadly, as a curve of the form $\tilde\gamma=\gamma\circ\varphi$, where $\varphi:[c,d] \to [a, b]$ is a homeomorphism for which there is a partition $(c_0, \dots, c_k)$ of $[c,d]$ such that the restriction of $\varphi$ to each subinterval $[c_{i-1}, c_i]$ is a diffeomorphism onto its image.
+**Def:** For an admissible curve $\gamma:[a,b]\to M$, we define a *reparametrization* of $\gamma$ a little bit more broadly, as a curve of the form $\tilde\gamma=\gamma\circ\varphi$, where $\varphi:[c,d] \to [a, b]$ is a homeomorphism for which there is a partition $(c_0, \dots, c_k)$ of $[c,d]$ such that the restriction of $\varphi$ to each subinterval $[c_{i-1}, c_i]$ is a diffeomorphism onto its image.
 
-
-**Def:** If $\gamma:[a,b] \to M$ is an admissible curve segment, the *length of $\gamma$* is $$L_g(\gamma) = \int_a^b \|\gamma'(t)\|_g\, dt.$$The integrand is bounded and continuous everywhere on $[a,b]$ except possibly at the finitely many points where $\gamma$ is not smooth, so this integral is well defined.
+**Def:** If $\gamma:[a,b] \to M$ is an admissible curve segment, the *length of $\gamma$* is $$L_g(\gamma) = \int_a^b \|\gamma'(t)\|_g\, dt.$$The integrand is bounded and continuous everywhere on $[a,b]$ except possibly at the finitely many points where $\gamma$ is not smooth, so this integral is well defined. The length of a curve whose domain is not compact is just the supremum of the lengths of its restrictions to compact subintervals. 
 
 **Properties of Lengths:** Suppose $(M, g)$ is a Riemannian manifold with or without boundary, and $\gamma:[a,b]\to M$ be an admissible curve.
 - *Additivity of Length:* If $a<c<b$, then $$L_g(\gamma) = L_g(\gamma|_{[a,c]}) + L_g(\gamma|_{[c,b]}).$$

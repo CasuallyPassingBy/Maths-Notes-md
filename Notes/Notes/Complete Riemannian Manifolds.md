@@ -3,7 +3,7 @@ tags:
   - RiemannianGeometry
 ---
 Subjects: [[Riemannian Geometry]]
-Links: [[Geodesics and Parallel Transport on Smooth Manifolds]], [[The Levi-Civita Connection on Riemannian Manifolds]], [[Complete Metric Spaces]], [[Smooth Riemannian Submersions]], [[Local Distance Functions on Riemannian Manifolds]]
+Links: [[Geodesics and Parallel Transport on Smooth Manifolds]], [[The Levi-Civita Connection on Riemannian Manifolds]], [[Complete Metric Spaces]], [[Smooth Riemannian Submersions]], [[Local Distance Functions on Riemannian Manifolds]], [[The Riemannian Distance Function]]
 
 **Def:** A Riemannian or psuedo-Riemannian manifold $(M, g)$ is siad to be *geodesically complete* if every maximal geodesic is defined for all $t\in \Bbb R$, or equivalently if the domain of the [[The Exponential Map on Riemannian Manifolds|exponential map]] is all of $TM$. 
 
@@ -29,6 +29,10 @@ Links: [[Geodesics and Parallel Transport on Smooth Manifolds]], [[The Levi-Civi
 **Prop:** Suppose $(M, g)$ is a complete, connected Riemannian manifold, and $p, q\in M$. every path-homotopy class of paths from $p$ to $q$ contains a geodesic segment $\gamma$ that minimizes length among all admissible curves in the same path-homotopy class. 
 
 **Prop:** Suppose $(M, g)$ is a complete, connected Riemannian manifold, $S\subseteq M$ is closed subset, and $f:M \to \Bbb R$ is a continuous function such that $f^{-1}\{0\} = S$ and $f$ is smooth with unit gradient on $M \setminus S$. Then $f(x) = d_g(x, S)$ for all $x\in M$. 
+
+**Def:** A curve $\gamma:[0, b) \to M$, with $0\le b <\infty$, is siad to *diverge to infinity* if for every compact set $K \subseteq M$, there is a time $T\in [0, b)$ such that $\gamma(t)\notin K$ for $t >T$. In the context of the one-point compactifications, this means that $\gamma(t)$ converges to the point at infinty in the [[Alexandroff compactification|one-point compactifaction]] of $M$ as $t\to b^-$ . 
+
+**Prop:** Let $(M, g)$ be a connected Riemannian manifold is complete iff every regular curve that diverges to infinity has infinite length. 
 
 **Prop:** Suppose $(M, g)$ is a connected Riemannian manifold, $P\subseteq M$ is a connected embedded submanifold, and $\hat g$ is the induced Riemannian metric on $P$. We know the folliwing.
 - $d_\hat g(p, q) \ge d_g(p, q)$ for $p, q\in P$.

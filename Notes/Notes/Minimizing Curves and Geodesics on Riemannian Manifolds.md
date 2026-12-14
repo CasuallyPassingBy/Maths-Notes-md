@@ -60,5 +60,4 @@ If $V$ is a piecewise smooth vector field along $\Gamma$, we can compute the cov
 - $S_c(p) = S_M(p, c) := \exp_p[\partial B_c(0)]$.
 This is because of the correspondence betweeen the metric balls, and geodesic balls. 
 
-**Lemma:** Let $(M, g)$ be a Riemennian manifolds, and let $p\in M$ and $v, w\in T_p M$, then $$\lim_{t \to 0} \frac{d_g(\exp_p tv, \exp_p tw)}{t} = \|v-w\|_g. $$
-**Myers-Steenrod Lemma:** Suppose $(M,g )$ and $(\widetilde M, \tilde g)$ are connected Riemannian manifolds, and ${\varphi: M \to\widetilde M}$ is a surjective metric isometry. Then $\varphi$ is a smooth Riemannian isometry. 
+**Myers-Steenrod Lemma:** Let $(\widetilde M, \tilde g)$ and $(M, g)$ be connected Riemannian manifolds. If ${\varphi: \widetilde M \to M}$ is a surjective [[Isometries on Metric Spaces|metric isometry]], then $\varphi$ is a [[Riemannian Metrics on Smooth Manifolds#^beb089|Riemannian isometry]].

@@ -49,7 +49,7 @@ We have a few of the geometric constructions that can be defined on a Riemannian
 
 **Prop:** Suppose $F: M \to N$ is a smooth map and $g$ is a Riemannian metric on $N$. Then $F^*g$ is a Riemannian metric on $M$ iff $F$ is a smooth immersion. 
 
-**Def:** If $(M, g)$ and $(\tilde M, \tilde g)$ are both Riemannian manifolds, a smooth map $\varphi: M \to \tilde M$ is called a *Riemannian isometry* if it is a diffeomorphism that satisfies $\varphi^*\tilde g = g$. Unwinding the definitions we see that it is equivalent to the requirement that $\varphi$ be a smooth bijection and each differential $d\varphi_p: T_pM \to T_{\varphi(p)} \widetilde M$ be a linear isometry. 
+**Def:** If $(M, g)$ and $(\tilde M, \tilde g)$ are both Riemannian manifolds, a smooth map $\varphi: M \to \tilde M$ is called a *Riemannian isometry* if it is a diffeomorphism that satisfies $\varphi^*\tilde g = g$. Unwinding the definitions we see that it is equivalent to the requirement that $\varphi$ be a smooth bijection and each differential $d\varphi_p: T_pM \to T_{\varphi(p)} \widetilde M$ be a linear isometry.  ^beb089
 
 More generally, $\varphi$ is called a *local isometry* if every point $p\in M$ has a neighborhood $U$ such that $\varphi|_U$ is an isometry of $U$ onto an open subset of $\tilde M$. 
 
