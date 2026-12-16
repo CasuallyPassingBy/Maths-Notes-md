@@ -62,4 +62,4 @@ Thursday: Lower Body B (Glutes, Quads & Hamstrings)
 Friday: Light Glute Pump & Gentle Stretch. Keep weights very light or bodyweight-only so you go into the weekend feeling refreshed.
  * Bodyweight Glute Bridges (Floor): 3 sets of 15–20 reps (with a 2-second squeeze at the top).
  * Clamshells (Floor): 2 sets of 15 reps per side.
- * Repeat Wednesday's Mobility Flow: 10 minutes at a relaxed pace.
+* Repeat Wednesday's Mobility Flow: 10 minutes at a relaxed pace.

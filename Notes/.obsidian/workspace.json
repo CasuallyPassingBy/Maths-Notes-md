@@ -95,7 +95,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -271,18 +271,18 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "d08e3c01f1324861",
+  "active": "60d7f0a89a56d295",
   "lastOpenFiles": [
     "Notes/Lee Chapter 6.md",
-    "Notes/Complete Riemannian Manifolds.md",
-    "Notes/Minimizing Curves and Geodesics on Riemannian Manifolds.md",
-    "Notes/Riemannian Metrics on Smooth Manifolds.md",
-    "Notes/Hyperbolic Spaces.md",
     "Journal/Voice Training Warm Ups.md",
+    "Notes/Yang Aran V2 Routine.md",
+    "Notes/Minimizing Curves and Geodesics on Riemannian Manifolds.md",
+    "Notes/Complete Riemannian Manifolds.md",
+    "Notes/Hyperbolic Spaces.md",
+    "Notes/Riemannian Metrics on Smooth Manifolds.md",
     "Notes/The Riemannian Distance Function.md",
     "Notes/Untitled.md",
     "Notes/Higher Order Derivatives and Taylor's Theorem for Real valued functions of Rn.md",
-    "Notes/Yang Aran V2 Routine.md",
     "Notes/Isometries in Vector Spaces.md",
     "Notes/Killing Vector Fields.md",
     "Notes/The Exponential Map on Lie Groups.md",
