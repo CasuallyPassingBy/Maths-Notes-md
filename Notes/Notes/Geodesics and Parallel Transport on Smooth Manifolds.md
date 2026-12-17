@@ -63,7 +63,7 @@ These considerations can be extended to pseudo-Riemannian manifold as well. Let 
 
 **Def:** Let $M$ be a smooth manifold with or without boundary and let $\nabla$ be a connection in $TM$. A *closed geodesic* in $M$ is a nonconstant geodesic segment $\gamma: [a, b]\to M$ such that ${\gamma(a) = \gamma(b)}$ and $\gamma'(a) = \gamma'(b)$. 
 
-**Prop:** Let $M$ be a smooth manifold with or without boundary and let $\nabla$ be a connection in $TM.$ We see thhat a geodesic segment is closed iff it extends to a periodic geodesic on all of $\Bbb R$.
+**Prop:** Let $M$ be a smooth manifold with or without boundary and let $\nabla$ be a connection in $TM.$ We see that a geodesic segment is closed iff it extends to a periodic geodesic on all of $\Bbb R$.
 
 # Parallel Transport
 

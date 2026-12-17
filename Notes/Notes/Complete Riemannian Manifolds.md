@@ -45,5 +45,9 @@ Links: [[Geodesics and Parallel Transport on Smooth Manifolds]], [[The Levi-Civi
 - If $M$ is [[Homogeneous Riemannian Manifolds|homogeneous]], then it is complete. 
 
 **Prop:** Let $(M, g)$ be a connected Riemannian manifold.
-- $M$ is complete iff the compact subsets of $M$ are exactly the closed and bounded ones.
+- $M$ is complete iff the compact subsets of $M$ are exactly the closed and bounded ones. This is also known as to say that $M$ is complete iff $M$ has the [[Proper Metric Spaces|Heine-Borel property]].
 - $M$ is compact iff it is complete and bounded.
+
+**Def:** Let $M$ be a smooth manifolds with a connection in $TM$. We define a *ray* in $M$ to be a geodesic $\gamma$ whose domain is $[0, \infty)$, and such that the restriction of $\gamma$ to $[0, b]$ is minimizing for every $b>0$. 
+
+**Prop:** Let $(M, g)$ be a complete connected, noncompact Riemannian manifold. For each $p\in M$ there is a ray in $M$ starting at $p$. 

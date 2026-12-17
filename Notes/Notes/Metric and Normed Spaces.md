@@ -49,6 +49,7 @@ The study of metric spaces and normed vector spaces. This note has focused mainl
 			- [[Peano Existence Theorem]]
 	- [[Hausdorff Distance]]
 - [[Total Boundedness]]
+- [[Proper Metric Spaces]]
 - [[Polish Spaces]]
 
 ## Integral Equations

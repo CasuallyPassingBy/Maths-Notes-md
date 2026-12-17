@@ -20,22 +20,22 @@
             }
           },
           {
-            "id": "d08e3c01f1324861",
+            "id": "3bf835d9ee76c613",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Hyperbolic Spaces.md",
+                "file": "Notes/Normal Neighbourhoods on Riemannian Manifolds.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Hyperbolic Spaces"
+              "title": "Normal Neighbourhoods on Riemannian Manifolds"
             }
           },
           {
-            "id": "a80282a8a0fcfe5c",
+            "id": "71c069bdb8e5742e",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -50,7 +50,7 @@
             }
           },
           {
-            "id": "1a62610597097417",
+            "id": "3503739cc89be067",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -62,6 +62,36 @@
               },
               "icon": "lucide-file",
               "title": "Minimizing Curves and Geodesics on Riemannian Manifolds"
+            }
+          },
+          {
+            "id": "a3364a661fba9c74",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Geodesics and Parallel Transport on Smooth Manifolds.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Geodesics and Parallel Transport on Smooth Manifolds"
+            }
+          },
+          {
+            "id": "a80282a8a0fcfe5c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Proper Metric Spaces.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Proper Metric Spaces"
             }
           },
           {
@@ -95,7 +125,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -271,14 +301,24 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "60d7f0a89a56d295",
+  "active": "a3364a661fba9c74",
   "lastOpenFiles": [
-    "Notes/Lee Chapter 6.md",
-    "Journal/Voice Training Warm Ups.md",
-    "Notes/Yang Aran V2 Routine.md",
+    "Notes/Real Induction.md",
     "Notes/Minimizing Curves and Geodesics on Riemannian Manifolds.md",
     "Notes/Complete Riemannian Manifolds.md",
+    "Notes/Geodesics and Parallel Transport on Smooth Manifolds.md",
+    "Notes/Normal Neighbourhoods on Riemannian Manifolds.md",
+    "Notes/Lee Chapter 6.md",
     "Notes/Hyperbolic Spaces.md",
+    "Notes/Hyperbolic Trigonometric Identities.md",
+    "Journal/Voice Training Warm Ups.md",
+    "Notes/Proper Metric Spaces.md",
+    "Notes/Local Compactness.md",
+    "Notes/Metric and Normed Spaces.md",
+    "Notes/Uniform Boundedness.md",
+    "Notes/Compactness in Metric Spaces.md",
+    "Notes/Compactness.md",
+    "Notes/Yang Aran V2 Routine.md",
     "Notes/Riemannian Metrics on Smooth Manifolds.md",
     "Notes/The Riemannian Distance Function.md",
     "Notes/Untitled.md",
@@ -286,21 +326,11 @@
     "Notes/Isometries in Vector Spaces.md",
     "Notes/Killing Vector Fields.md",
     "Notes/The Exponential Map on Lie Groups.md",
-    "Notes/Compactness in Metric Spaces.md",
-    "Notes/Normal Neighbourhoods on Riemannian Manifolds.md",
     "Notes/Total Boundedness.md",
     "Notes/Limit Point Compactness.md",
     "Notes/Homogeneous Riemannian Manifolds.md",
-    "Notes/The Exponential Map on Riemannian Manifolds.md",
     "Pasted image 20261204215911.png",
-    "Notes/The Levi-Civita Connection on Riemannian Manifolds.md",
-    "Notes/Complete Metric Spaces.md",
-    "Kanban/Lee Chapter 6.md",
-    "Kanban/Untitled Kanban.md",
     "Kanban",
-    "Notes/Spheres in Rn.md",
-    "Notes/Local Distance Functions on Riemannian Manifolds.md",
-    "Notes/Interesting Stuff I Want Continue Learning.md",
     "Untitled.canvas",
     "Untitled",
     "Pasted image 20251214203014.png",

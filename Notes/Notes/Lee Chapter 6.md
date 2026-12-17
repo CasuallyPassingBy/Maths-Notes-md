@@ -27,10 +27,8 @@ kanban-plugin: basic
 
 ## Incomplete
 
-- [ ] 3
 - [ ] 5<br>b)<br>c)<br>d)
 - [ ] 8
-- [ ] 14
 - [ ] 23
 - [ ] 24
 
@@ -40,12 +38,14 @@ kanban-plugin: basic
 **Complete**
 - [x] 1
 - [ ] 2
+- [x] 3
 - [ ] 4
 - [x] 7
 - [x] 10
 - [x] 11
 - [x] 12
 - [x] 13
+- [x] 14
 
 
 ***

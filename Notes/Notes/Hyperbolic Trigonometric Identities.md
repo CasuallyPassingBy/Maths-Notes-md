@@ -15,7 +15,6 @@ $$ \cosh(\alpha \pm \beta) = \cosh \alpha \cosh \beta \pm \sinh \alpha \sinh \be
 $$ \tanh(\alpha \pm \beta) = \frac{\tanh \alpha \pm \tanh \beta}{1 \pm \tanh \alpha \tanh \beta} $$
 
 ### Double Angle
-
 $$ \sinh (2\theta) = 2 \sinh \theta \cosh \theta $$
 $$ \cosh (2\theta) = \cosh^2 \theta + \sinh^2 \theta = 2 \cosh^2 \theta - 1 = 1 + 2 \sinh^2 \theta $$
 $$ \tan (2\theta) = \frac{2 \tanh \theta} {1 + \tanh^2 \theta} $$
