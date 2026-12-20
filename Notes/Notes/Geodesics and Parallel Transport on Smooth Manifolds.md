@@ -7,7 +7,7 @@ Links: [[Affine Connections on Smooth Manifolds]], [[The Tangent Bundle of a Smo
 
 # Vector And Tensor Fields along Curves
 
-**Def:** Let $M$ be a smooth manifold with or without boundary. Given a smooth curve $\gamma:I\to M$, a *vector field along $\gamma$* is a continuous map $V: I\to TM$ such that $V(t)\in T_{\gamma(t)}M$ for every $t\in I;$ it is a *smooth vector field along $\gamma$* if it is smooth as a map from $I$ to $TM$. We let ${\frak X}(\gamma)$ denote the set of all smooth vector fields along $\gamma$. 
+**Def:** Let $M$ be a smooth manifold with or without boundary. Given a smooth curve $\gamma:I\to M$, a *vector field along $\gamma$* is a continuous map $V: I\to TM$ such that $V(t)\in T_{\gamma(t)}M$ for every ${t\in I;}$ it is a *smooth vector field along $\gamma$* if it is smooth as a map from $I$ to $TM$. We let ${\frak X}(\gamma)$ denote the set of all smooth vector fields along $\gamma$. 
 
 **Obs:** We see that ${\frak X}(\gamma)$ is a real vector space under pointwise vector addition and multiplication by constants, and it is a module over $\mathcal C^\infty(I)$ with multiplications defined pointwise $$(fX)(t) = f(t) X(t). $$
 **Def:** Suppose $\gamma:I\to M$ is a smooth curve and $\widetilde V$ is a smooth vector field on an open subset of $M$ containing the image of $\gamma$. Define $V: I\to TM$ by setting $V(t) = \widetilde V_{\gamma(t)}$ for each $t\in I$. We see that $V$ is smooth. A smooth vector field along $\gamma$ is said to be *extendible* if there exists a smooth vector field $\widetilde V$ on a neighbourhood of the image of $\gamma$ that is relate to $V$ by $V = \widetilde V \circ \gamma$. 
