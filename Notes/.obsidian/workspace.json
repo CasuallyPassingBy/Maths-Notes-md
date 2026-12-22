@@ -79,7 +79,8 @@
               "title": "Yang Aran V2 Routine"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -255,10 +256,10 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "3bf835d9ee76c613",
+  "active": "60d7f0a89a56d295",
   "lastOpenFiles": [
-    "Notes/Normal Neighbourhoods on Riemannian Manifolds.md",
     "Kanban/Lee Chapter 6.md",
+    "Notes/Normal Neighbourhoods on Riemannian Manifolds.md",
     "Notes/Complete Riemannian Manifolds.md",
     "Notes/Minimizing Curves and Geodesics on Riemannian Manifolds.md",
     "Journal/Voice Training Warm Ups.md",
