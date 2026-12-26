@@ -58,7 +58,9 @@
                 "file": "Journal/Voice Training Warm Ups.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Voice Training Warm Ups"
@@ -73,7 +75,9 @@
                 "file": "Notes/Yang Aran V2 Routine.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Yang Aran V2 Routine"
@@ -258,13 +262,13 @@
   },
   "active": "60d7f0a89a56d295",
   "lastOpenFiles": [
+    "Notes/Yang Aran V2 Routine.md",
     "Kanban/Lee Chapter 6.md",
     "Notes/Normal Neighbourhoods on Riemannian Manifolds.md",
     "Notes/Complete Riemannian Manifolds.md",
     "Notes/Minimizing Curves and Geodesics on Riemannian Manifolds.md",
     "Journal/Voice Training Warm Ups.md",
     "Notes/Geodesics and Parallel Transport on Smooth Manifolds.md",
-    "Notes/Yang Aran V2 Routine.md",
     "Notes/Proper Metric Spaces.md",
     "Notes/Real Induction.md",
     "Notes/Hyperbolic Spaces.md",
