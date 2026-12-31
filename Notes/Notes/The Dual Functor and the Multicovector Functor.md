@@ -3,13 +3,13 @@ tags:
   - DifferentialGeometry
 ---
 Subjects: [[Differential Geometry]]
-Links: [[Dual Vector Spaces]], [[Exterior Algebra of Multicovectors]], [[Categories and Functors]]
+Links: [[Dual Vector Spaces]], [[Exterior Algebra of Multicovectors]], [[Abstract and Concrete Categories]]
 
 **Prop:** Suppose $V$, $W$ and $S$ are real vector spaces.
 - If $\text{id}_V: V \to V$ is the identity map on $V$, then $\text{id}_V': V' \to V'$ is the identity map on $V'$.
 - If $f:V \to W$ and $g: W \to S$ are linear maps, then $(g \circ f)' = f' \circ g'$ 
 
-Then the dual construction $\mathcal F: (\;\;) \to (\;\;)'$ is a contravariant functor from the category of vector spaces to itself: for $V$ a real vector space, $\mathcal F(V) = V'$ and for $f \in \mathcal L(V, W)$, $\mathcal F(f) = f' \in \mathcal L(W', V')$. 
+Then the dual construction $\mathcal F: (\;\;) \to (\;\;)'$ is a contravariant functor from the category of vector spaces to itself: for $V$ a real vector space, $\mathcal F(V) = V'$ and for $f \in \mathcal L(V, W)$, ${\mathcal F(f) = f' \in \mathcal L(W', V')}$. 
 
 We fix a positive integer $k$. For any linear map $L: V \to W$ of vector spaces, define the *pullback map* $L^*: A_k(W) \to A_k(V)$ to be $$(L^* f)(v_1, \dots, v_k) = f(L v_1, \dots, L v_k))$$for $f\in A_k(W)$ and $v_1, \dots, v_k \in V$. It is easy ti see that $L^*$ is linear map.
 

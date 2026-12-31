@@ -32,7 +32,7 @@ A *reparametrisation* of a path $f:[0, 1] \to X$ is a path of the form $f\circ \
 **Prop:** Let $f,g: [0, 1] \to X$ be two paths from $p$ to $q$. We see that $f\sim g$ iff $f \cdot \bar g \sim c_p$. 
 
 **Properties of Path Class Product:** Let $f$ by any path from $p$ to $q$ in a space $X$, and let $g$ and $h$ be any paths in $X$. Path multiplication satisfies the following properties:
-- $[c_p] \cdot [f] = [f] \cdot [c_q] = f$.
+- $[c_p] \cdot [f] = [f] \cdot [c_q] = [f]$.
 - $[f] \cdot [\bar f] = [c_p]$, and $[\bar f] \cdot [f] = [c_q]$.
 - $[f] \cdot( [g] \cdot [h]) = ([f] \cdot [g]) \cdot [h]$ whenever either side is defined.
 
@@ -106,7 +106,7 @@ The homomorphism $\varphi_*: \pi_1(X, p) \to \pi_1(Y, \varphi(p))$ is called the
 
 **Topological Invariance of $\pi_1$:** Homeomorphic spaces have isomorphic funfamental groups. Specifically, if $\varphi: X \to Y$ is a homeomorphism, then $\varphi_*:\pi_1(X, p) \to \pi_1(Y, \varphi(p))$ is an isomorphism.
 
-We see that $\pi_1: \mathsf{Top}_*\to \mathsf{Grp}$ assigns to each pointed topological space $(X, p)$ its fundamental group based at $p$, and to each pointed continuous map its induced homomorphism. We see that *fundamental group functor $\pi_1$* is [[Categories and Functors#^66a925|covariant]].
+We see that $\pi_1: \mathsf{Top}_*\to \mathsf{Grp}$ assigns to each pointed topological space $(X, p)$ its fundamental group based at $p$, and to each pointed continuous map its induced homomorphism. We see that *fundamental group functor $\pi_1$* is [[Abstract and Concrete Categories#^66a925|covariant]].
 
 **Prop:** Suppose $A$ is a [[Topological Subspaces#Retractions|retract]] of $X$. If $r:X \to A$ is any retraction, then for any $p\in A$, ${(\iota_A)_*: \pi_1(A, p) \to \pi_1(X, p)}$ is injective and $r_*: \pi_1(X, p) \to \pi_1(A, p)$ is surjective. 
 

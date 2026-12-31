@@ -4,7 +4,7 @@ tags:
   - CategoryTheory
 ---
 Subjects: [[Group Theory]], [[Category Theory]]
-Links: [[Group Homomorphisms and Isomorphisms]], [[Groups]], [[Categories and Functors]]
+Links: [[Group Homomorphisms and Isomorphisms]], [[Groups]], [[Abstract and Concrete Categories]]
 
 **Def:** Let $X$ be an object in the category $\mathsf C$. A morphism $f: X \to X$ is called an *endomorphism*. Additionally, If we $f:X \to X$ is an isomorphism and an endomorphism, then $f$ is called an *automorphism*. The class of automorphism of $X$ is denoted as $\text{Aut}_\mathsf C (X).$ 
 

@@ -41,3 +41,4 @@ I am using Dummit's and Foote's 'Abstract Algebra', in particular the chapters t
 	- [[Principal Ideal Domains]]
 		- [[Bézout Domains]]
 	- [[Unique Factorisation Domains]]
+- [[Zariski Topology]]

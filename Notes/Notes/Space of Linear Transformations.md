@@ -38,4 +38,4 @@ _**Identity:**_ $TI = IT = T$, given the correct domain and range.
 
 _**Distributivity:**_ $(S_1 + S_2)T=S_1T+S_2T$, given the correct domain and range.
 
-**Obs:** That for a given field $K$, we can define a [[Categories and Functors|category]] of $K$-vector spaces with linear maps as their morphisms. This category is denoted by ${\sf Vect}_K$. 
+**Obs:** That for a given field $K$, we can define a [[Abstract and Concrete Categories|category]] of $K$-vector spaces with linear maps as their morphisms. This category is denoted by ${\sf Vect}_K$. 

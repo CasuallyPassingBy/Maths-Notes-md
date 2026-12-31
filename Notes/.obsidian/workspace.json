@@ -8,18 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "3bf835d9ee76c613",
-            "type": "leaf",
-            "state": {
-              "type": "kanban",
-              "state": {
-                "file": "Kanban/Lee Chapter 6.md"
-              },
-              "icon": "lucide-trello",
-              "title": "Lee Chapter 6"
-            }
-          },
-          {
             "id": "71c069bdb8e5742e",
             "type": "leaf",
             "state": {
@@ -67,12 +55,12 @@
             }
           },
           {
-            "id": "60d7f0a89a56d295",
+            "id": "f089b010eddf7502",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Yang Aran V2 Routine.md",
+                "file": "Notes/Functoriality.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -80,11 +68,45 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Yang Aran V2 Routine"
+              "title": "Functoriality"
+            }
+          },
+          {
+            "id": "3e4f88e4a45fc41b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Abstract and Concrete Categories.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Abstract and Concrete Categories"
+            }
+          },
+          {
+            "id": "a9405b8a7ef213ab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Fundamental Group of the Circle.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Fundamental Group of the Circle"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -260,34 +282,34 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "60d7f0a89a56d295",
+  "active": "f089b010eddf7502",
   "lastOpenFiles": [
+    "Notes/Abstract and Concrete Categories.md",
+    "Notes/Functoriality.md",
+    "Notes/Fundamental Group of the Circle.md",
+    "Notes/Category Theory.md",
+    "Notes/Singular Homology.md",
+    "Notes/Singular Homology of Spheres.md",
+    "Notes/Topology.md",
+    "Journal/Voice Training Warm Ups.md",
+    "Notes/Bases, Subbases, and Local Basis for Topological Spaces.md",
+    "Notes/Limit Points and Closure.md",
+    "Notes/Functions.md",
+    "Notes/Zariski Topology.md",
+    "Notes/Prime Ideals on Commutative Rings.md",
+    "Notes/Ring Theory.md",
+    "Notes/Fundamental Group of a Topological Space.md",
+    "Notes/The Dual Functor and the Multicovector Functor.md",
+    "Notes/Categorical Duality.md",
+    "Notes/Orderings.md",
+    "Notes/Untitled.md",
     "Notes/Yang Aran V2 Routine.md",
     "Kanban/Lee Chapter 6.md",
     "Notes/Normal Neighbourhoods on Riemannian Manifolds.md",
     "Notes/Complete Riemannian Manifolds.md",
     "Notes/Minimizing Curves and Geodesics on Riemannian Manifolds.md",
-    "Journal/Voice Training Warm Ups.md",
     "Notes/Geodesics and Parallel Transport on Smooth Manifolds.md",
     "Notes/Proper Metric Spaces.md",
-    "Notes/Real Induction.md",
-    "Notes/Hyperbolic Spaces.md",
-    "Notes/Hyperbolic Trigonometric Identities.md",
-    "Notes/Local Compactness.md",
-    "Notes/Metric and Normed Spaces.md",
-    "Notes/Uniform Boundedness.md",
-    "Notes/Compactness in Metric Spaces.md",
-    "Notes/Compactness.md",
-    "Notes/Riemannian Metrics on Smooth Manifolds.md",
-    "Notes/The Riemannian Distance Function.md",
-    "Notes/Untitled.md",
-    "Notes/Higher Order Derivatives and Taylor's Theorem for Real valued functions of Rn.md",
-    "Notes/Isometries in Vector Spaces.md",
-    "Notes/Killing Vector Fields.md",
-    "Notes/The Exponential Map on Lie Groups.md",
-    "Notes/Total Boundedness.md",
-    "Notes/Limit Point Compactness.md",
-    "Notes/Homogeneous Riemannian Manifolds.md",
     "Pasted image 20261204215911.png",
     "Kanban",
     "Untitled.canvas",

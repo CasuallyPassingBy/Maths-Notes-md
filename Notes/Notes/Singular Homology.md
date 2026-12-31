@@ -30,7 +30,7 @@ The kernel of the boundary operator is $Z_n(X) := \ker \partial_n$, and is calle
 **Def:** The *$p$th singular homology group of $X$* is defined to be the quotient group $$H_p(X) := Z_p(X)/B_p(X) = \ker\partial_p/\text{Im}\partial_{p+1}.$$
 The equivalence class of a $p$-cycle $c$ in $H_p(X)$ is denoted by $[c]$, and is called its *homology class*. If two $p$-cycles determine the same homology class, they are said to be *homologous*. 
 
-**Def:** Given a continuous map $f:X \to Y$, let $f_\#: C_p(X) \to C_p(Y)$ be homoemorphism defined by setting $f_\sharp\sigma := f\circ \sigma$ for each singular $p$-simplex $\sigma$. 
+**Def:** Given a continuous map $f:X \to Y$, let $f_\#: C_p(X) \to C_p(Y)$ be homomorphism defined by setting $f_\sharp\sigma := f\circ \sigma$ for each singular $p$-simplex $\sigma$. 
 
 **Obs:** A key fact is that $f_\sharp$ commutes with the boundary operators $$f_\sharp(\partial \sigma) = \partial(f_\sharp \sigma).$$This means that $f_\sharp$ is actually a chain map, $f_\sharp: C_\bullet(X) \to C_\bullet(Y)$. Thus that $f_\sharp$ maps $Z_p(X)$ to $Z_p(Y)$ and $B_p(X)$ to $B_p(Y)$, and therefore passes to the quotient to define a homomorphism $f_*: H_p(X) \to H_p(Y)$, called the *homomorphism induced by $f$.*
 

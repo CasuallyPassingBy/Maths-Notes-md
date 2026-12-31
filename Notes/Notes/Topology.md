@@ -111,6 +111,7 @@ An important offshoot of topology is [[Algebraic Topology|algebraic topology]]. 
 - [[Topological Groups]]
 	- [[Continuous Actions of Groups]]
 	- [[Homogeneous Spaces]]
+- [[Zariski Topology]]
 - [[Topological Connectedness]]
 	- [[Path Connectedness]]
 		- [[Local Path Connectedness]]

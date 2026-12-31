@@ -40,7 +40,7 @@ G \arrow[d, two heads,"\pi"'] \arrow[r, "f"]\arrow[dr, "\pi \circ f"] & H \arrow
 \end{tikzcd}
 \end{document}
 ```
-Thus, $(-)^\text{ab}: \sf Grp \to Ab$ is a [[Categories and Functors|covariant functor]], where $G \mapsto G^\text{ab}$, and $(f: G \to H) \mapsto f^\text{ab}: G^\text{ab} \to H^\text{ab}$. 
+Thus, $(-)^\text{ab}: \sf Grp \to Ab$ is a [[Abstract and Concrete Categories|covariant functor]], where $G \mapsto G^\text{ab}$, and $(f: G \to H) \mapsto f^\text{ab}: G^\text{ab} \to H^\text{ab}$. 
 
 **Prop:** Let $\{G_\alpha \mid \alpha<\kappa\}$ be a collection of groups. Then $$\left(\coprod_{\alpha<\kappa} G_\alpha\right)^\text{ab} \cong \bigoplus_{\alpha <\kappa} G_\alpha^\text{ab}.$$This means that $(-)^\text{ab}$ sends the [[Free Product of Groups|coproduct]] of $\sf Grp$ to the coproduct of the images in $\sf Ab$. 
 

@@ -3,7 +3,7 @@ tags:
   - Topology/AlgebraicTopology
 ---
 Subjects: [[Algebraic Topology]]
-Links: [[Fundamental Group of a Topological Space]], [[Categories and Functors]], [[Free Product of Groups]], [[Wedge Sums]]
+Links: [[Fundamental Group of a Topological Space]], [[Abstract and Concrete Categories]], [[Free Product of Groups]], [[Wedge Sums]]
 
 **Seifert-Van Kampen Theorem:** Let $X$ be a topological space. Suppose that $U, V \subseteq X$ are open subsets whose union is $X$, with $U, V$, and $U \cap V$ path-connected, and $p\in U \cap V$. The four inclusion maps
 ```tikz

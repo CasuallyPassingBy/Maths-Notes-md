@@ -18,7 +18,7 @@ We are generalising the notion of [[Prime Numbers|prime]] in the integers. The *
 **Prop:** Let $R$ be a commutative ring. if $I$ and $J$ are ideals of $R$ and $P$ is a prime ideal of $R$ that contains $IJ$, then either $I$ or $J$ is contained in $P$. 
 
 **Prop:** Let $\varphi:R \to S$ be a homomorphism of commutative rings.
-- If $P$ is a prime ideal of $S$, the $\varphi^{-1}[P] = R$ or $\varphi^{-1}[R]$ is a prime ideal of $R$. In particular, if $R\subseteq S$, and $\varphi$ is the inclusion then $P \cap R$ is either $R$ or a prime ideal of $R$. 
+- If $P$ is a prime ideal of $S$, the $\varphi^{-1}[P] = R$ or $\varphi^{-1}[P]$ is a prime ideal of $R$. In particular, if ${R\subseteq S}$, and $\varphi$ is the inclusion then $P \cap R$ is either $R$ or a prime ideal of $R$. 
 - If $M$ is a maximal ideal of $S$ and $\varphi$ is surjective then $\varphi^{-1}[M]$ is a maximal ideal of $R$. 
 
 **Prop:** If $R$ is a finite commutative ring, then every prime ideal of $R$ is maximal. 

@@ -16,7 +16,7 @@ X \arrow[r, "F"'] & Y
 \end{document}
 ```
 
-Equivariant maps are homomorphism in the [[Categories and Functors|category]] of $G$-sets (for a fixed $G$). Hence they are also known as $G$-morphisms, $G$-maps, or $G$-homomorphisms. Isomorphisms of $G$-sets are simply bijective equivariant maps. Note that the inverse of a $G$-isomorphism is another $G$-isomorphism
+Equivariant maps are homomorphism in the [[Abstract and Concrete Categories|category]] of $G$-sets (for a fixed $G$). Hence they are also known as $G$-morphisms, $G$-maps, or $G$-homomorphisms. Isomorphisms of $G$-sets are simply bijective equivariant maps. Note that the inverse of a $G$-isomorphism is another $G$-isomorphism
 
 **Example:** Let $G$ and $H$ be groups, and $\phi: G \to H$ be a Lie group homomorphism. There is a natural action of $G$ on itself by left-translation. We define a left action $\theta$ of $G$ on $H$ by $$\theta(g, h) = F(g) h.$$ With respect to theses $G$-actions, $F$ is an equivariant. 
 

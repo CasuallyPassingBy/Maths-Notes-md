@@ -34,7 +34,7 @@ E \arrow{rr}{F} \arrow{dr}{\pi}&& E' \arrow{dl}{\pi'} \\
 ```
 and whose restriction to each fiber is linear. If there exists a bundle homomorphism $F: E \to E'$ over $M$ that is also a (smooth) bundle isomorphism, then we say that $E$ and $E'$ are *(smoothly) isomorphic over $M$*.
 
-The collection of all vector bundles together with bundle maps between them forms a [[Categories and Functors|category]].
+The collection of all vector bundles together with bundle maps between them forms a [[Abstract and Concrete Categories|category]].
 
 **Prop:** Suppose $E$ and $E'$ are smooth vector bundles over a smooth manifold with or without boundary, and $F: E \to E'$ is a bijective smooth bundle homomorphism over $M$. Then $F$ is a smooth bundle isomorphism. 
 
