@@ -60,6 +60,23 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "Notes/Galois Groups of Polynomials.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Galois Groups of Polynomials"
+            }
+          },
+          {
+            "id": "22d72dd9a6864729",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "Notes/Functoriality.md",
                 "mode": "source",
                 "source": false,
@@ -69,6 +86,23 @@
               },
               "icon": "lucide-file",
               "title": "Functoriality"
+            }
+          },
+          {
+            "id": "0b050e543eb2139b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Galois Field Extensions.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Galois Field Extensions"
             }
           },
           {
@@ -106,7 +140,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -282,11 +316,13 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "f089b010eddf7502",
+  "active": "22d72dd9a6864729",
   "lastOpenFiles": [
+    "Notes/Galois Field Extensions.md",
     "Notes/Abstract and Concrete Categories.md",
-    "Notes/Functoriality.md",
     "Notes/Fundamental Group of the Circle.md",
+    "Notes/Functoriality.md",
+    "Notes/Galois Groups of Polynomials.md",
     "Notes/Category Theory.md",
     "Notes/Singular Homology.md",
     "Notes/Singular Homology of Spheres.md",
@@ -308,8 +344,6 @@
     "Notes/Normal Neighbourhoods on Riemannian Manifolds.md",
     "Notes/Complete Riemannian Manifolds.md",
     "Notes/Minimizing Curves and Geodesics on Riemannian Manifolds.md",
-    "Notes/Geodesics and Parallel Transport on Smooth Manifolds.md",
-    "Notes/Proper Metric Spaces.md",
     "Pasted image 20261204215911.png",
     "Kanban",
     "Untitled.canvas",

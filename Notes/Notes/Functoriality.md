@@ -25,6 +25,8 @@ An *endofunctor* is a functor whose domain is equal to its codomain.
 - The *fundamental group* defines a functor $\pi_1: \sf Top_* \to Group$; a continuous function ${f:(X, x) \to (Y, y)}$ of based spaces induces a group homomorphism ${f_*:\pi_1(X, x)\to \pi_1(Y, y)}$ and this assignment is functorial. A precise expression of the statement that "the fundamental group is a homotopy invariant" is that this functor factors through the functor $\sf Top_* \to Htpy_*$ to define a functor $\pi_1:\sf Htpy_* \to Group$. 
 - A related functor $\Pi_1: \sf Top \to Groupoid$ assigns an unbased topological space its fundamental groupoid. A continuous function $f: X\to Y$ induces a functor ${f_* : \Pi_1(X) \to \Pi_1(Y)}$ that carries a point $x\in X$ to the point $f(x)\in Y$. This mapping extends to morphisms in $\Pi_1(X)$ because functions preserve paths and path homotopy classes.
 - For each $n \in \Bbb Z$, there are functors $Z_n, B_n, H_n: {\sf Ch}_R \to {\sf Mod}_R$. The functor $Z_n$ computes the $n$-cycles defined by $Z_n C_\bullet := \ker(d: C_{n}\to C_{n-1})$. The functor $B_n$ computes the $n$-boundary defined by $B_n C_\bullet:= \text{im}(d: C_{n+1}\to C_n)$. The functor $H_n$ computes the $n$th homology $H_n C_\bullet := Z_nC_\bullet/B_nC_\bullet.$  We see that these constructions are functorial. Considering all degrees simultaneously, the cycle, boundary, and homology functors assemble into functors $Z_*, B_*, H_*: {\sf Ch}_R \to {\sf GrMod}_R$ from the category of chain complex ot the category of graded $R$-modules. The [[Singular Homology]] of a topological space is defined by a precomposing $H_*$ with a suitable functor ${\sf Top \to Ch}_R$. 
+- If we regard groups as one-object groupoids, then the categorical analogue of group homomorphisms is a functor between the one-object groupoids.
+- If we regard preorders as categories, then the categorical analogue order-preserving functions are functors between these preorder categories. 
 
 **Th (Brouwer Fixed Point Theorem):** Any continuous endomorphism of a $n$-dimensional ball has a fixed point. 
 
@@ -38,6 +40,24 @@ The assignment are required to satisfy the following two *functoriality axioms*:
 - For each object $c$ in $\sf C$, $F(\text{id}_c) = \text{id}_{F(c)}$ 
 
 **Notation:** To avoid unnatural arrow-theoretic representations, a morphis in the domain of a functor $F: \sf C^\text{op}\to D$ will always be depicted as an arrow $f:c\to c'$ in $\sf C$, pointing from its domain in $\sf C$ to its codomain in $\sf C$. Similarly, its image will always be depicted as the arrow ${F(f): F(c') \to F(c)}$ in $\sf D$, pointing from its domain to its codomain. 
+
+**Def:** Given functors $F: \sf D\to C$ and $G: \sf E\to C$, then there is a category, called the *comma category* $F\downarrow G$, which has 
+- as objects, triples $(d\in {\sf D}, e\in {\sf E}, f: F(d) \to G(e) \in {\sf C})$, and
+- as morphism $(d, e, f)\to (d', e', f')$, a pair of morphisms $(h: d\to d', k: e\to e')$ so that the square
+```tikz
+\usepackage{tikz-cd}
+\usepackage{amsfonts, amsmath, amssymb}
+
+\begin{document}
+\begin{tikzcd}[row sep=2cm, column sep=2cm]
+     F(d)\arrow[r, "f"]\arrow[d, "F(h)"'] & G(e)\arrow[d, "G(k)"'] \\
+     F(d')\arrow[r, "{f'}"] & G(e')
+   \end{tikzcd}
+\end{document}
+```
+commutes in $\sf C$, i.e., so that $f'\circ F(h) = G(k) \circ f$.
+
+**Prop:** We can define two projection functors $\text{dom}:$  
 
 **Examples:** 
 - The contravariant power set functor $P: \sf Set^\text{op}\to Set$ sends a set $X$ to its power set $\mathcal P(X)$ and a function $f:X \to Y$ to the inverse function $f^{-1}: \mathcal P(Y) \to \mathcal P(X)$ that sends $B\subseteq Y$ to $f^{-1}[B]$. 
@@ -62,7 +82,7 @@ The action specified by a functor $\mathsf BG \to \sf C$ somtimes called a *left
 
 **Cor:** When a group $G$ acts functorially on an object $X$ in a category $\sf C$, its elements $g$ must act by automorphism $g_*: X\to X$ and, moreover $(g_*)^{-1} = (g^{-1})_*$. 
 
-**Def:** If $\sf C$ is locally small, then for any object $c\in \sf C$ we may define a paor covariant and contravariant *functors presented by* $c$: 
+**Def:** If $\sf C$ is locally small, then for any object $c\in \sf C$ we may define a pair covariant and contravariant *functors presented by* $c$: 
 ```tikz
 \usepackage{tikz-cd}
 \begin{document}
@@ -79,7 +99,7 @@ The action specified by a functor $\mathsf BG \to \sf C$ somtimes called a *left
 \end{tikzcd}
 \end{document}
 ```
-The notation suggests the action on objects: the functor $\mathcal C(c, -)$ carries $x\in \sf C$ to the set $\mathsf C(c, x)$ of arrows from $c$ to $x$ in $\sf C$. Dually, the functor $\mathsf C(-, c)$ carries $x\in \sf C$ to the set $\mathsf C(x, c)$. 
+The notation suggests the action on objects: the functor $\mathsf C(c, -)$ carries $x\in \sf C$ to the set $\mathsf C(c, x)$ of arrows from $c$ to $x$ in $\sf C$. Dually, the functor $\mathsf C(-, c)$ carries $x\in \sf C$ to the set $\mathsf C(x, c)$. 
 
 The fucntor $\mathsf C(c, -)$ carries a morphism $f: x\to y$ to the post-composition function ${f_*: \mathsf C(c, x) \to \mathsf C(c, y)}$. Dually, the functor $\mathsf C(-, c)$ carries $f$ to the pre-composition function ${f^*: \mathsf C(y, c) \to \mathsf C(x, c)}$. Note that post-composition defines a *covariant* action on hom-sets, while precomposition defines *contravariant* action.
 
@@ -114,5 +134,6 @@ The fucntor $\mathsf C(c, -)$ carries a morphism $f: x\to y$ to the post-composi
 - For any topological space $X$, there is a contravariant isomorphism of poset categories ${\mathcal O(X)\cong \mathcal C(X)^\text{op}}$ that associates an open subset of $X$ to its closed complement.
 - The category $\mathsf{Mat}_R$ is isomorphic to its opposite via an identity-on-objects functor that carries a matrix to its transpose. 
 - Let $E/F$ be a finite *Galois extension* and the size of the group $\text{Aut}(E/F)$ of automorphism of $E$ fixing every element of $F$ is equal to the index $[E: F]$. In this case, $G := \text{Aut}(E/F)$ is the called the *Galois group* of the Galois extension of $E/F$.
-  
-  Consider the *orbit category* $\mathcal O_G$ associated to the group $G$. Its objects are subgroups ${H\le G,}$ which we identify with the left $G$-set $G/H$ of left cosets of $H$. Morphisms ${G/H \to G/K}$ are $G$-equivariant maps. 
+  Consider the *orbit category* $\mathcal O_G$ associated to the group $G$. Its objects are subgroups ${H\le G,}$ which we identify with the left $G$-set $G/H$ of left cosets of $H$. Morphisms ${G/H \to G/K}$ are $G$-equivariant maps. We see that morphisms are of the form ${gH\mapsto g\gamma K,}$ where $\gamma\in G$ is an element so that $\gamma^{-1}H \gamma\subseteq K$.
+  Let ${\sf Field}^E_F$ denote the subcategory of $F/\sf Field$ whose objects are intermediate fields ${F\subseteq K \subseteq E}$. A morphism $K \to L$ is a field homomorphism that fixes the elements of $F$ pointwise. Note that the group of automorphisms of the object $E$ in ${\sf Field}^E_F$ is the Galois group $\text{Aut}(E/F)$. 
+  We define a functor $\Phi: \mathcal O_G^\text{op}\to {\sf Field}^E_F$ that sends $H\le G$ to the subfield of $E$ of elements that are fixed by $H$ under the action of the Galois group. If $G/H\to G/K$ is induced by $\gamma$, then the field homomorphism $x\mapsto \gamma(x)$ sends an elenent $x\in E$ that is fixed by $K$ to an element $\gamma(x)\in E$ that is fixed by $H$. This defines the action of the functor $\Phi$ on morphisms. [[Galois Groups of Polynomials|The fundamental theorem of Galois theory]] asserts that $\Phi$ defines a bijection on objects in fact more is true: $\Phi$ defines an isomorphism of categories $\mathcal O_G^\text{op}\cong {\sf Field}^E_F$. 
