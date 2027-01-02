@@ -52,6 +52,8 @@ There are several examples for categories:
 
 **Def:** A category is *discrete* if every morphism is an identity. 
 
+**Def:** In the case of the discrete category with only one object it is called the *terminal category* and can be denoted with $\bf 1$. 
+
 **Def:** An *isomorphism* in a category is a morphism $f: X\to Y$ for which there exists a morphism $g: Y \to X$ so that $g\circ f = \text{id}_X$ and $f\circ g = \text{id}_Y$. The objects $X$ and $Y$ are *isomorphic* whenever there exists an isomorphism between $X$ and $Y$, in whcih case one writes $X\cong Y$. 
 
 An *endomorphism*, a morphism whose domain equal its codomain, that is a isomorphism is called an *automorphism*.
@@ -95,7 +97,7 @@ An *endomorphism*, a morphism whose domain equal its codomain, that is a isomorp
 \end{document}
 ```
 *commutes*.
-The categories $c/\sf C$ and ${\sf C}/c$ are called *slice categories* of $\sf C$ *under* and *over* $c$, respectively.
+The categories $c/\sf C$ and ${\sf C}/c$ are called *slice categories* of $\sf C$ *under* and *over* $c$, respectively. We also call $\mathsf C/c$ the *slice category* and $c/\sf C$ the *coslice category*. 
 
 # Functors (to be moved)
 

@@ -29,6 +29,8 @@ The equivalence class $[\sigma]$ of $\sigma$ under $\equiv_l$ is $\sigma H$, and
 
 **Cor:** Every finite group of prime order is cyclic
 
+**Prop:** We see that the construction of the set of conjugacy classes of elements of a group is functorial, defining a functor $\text{Conj}: \sf Group \to Set$. We also see that any pair of groups whose sets of conjugacy classes have different cardinalities cannot be isomorphic. 
+
 # Normal Subgroups
 
 **Def:** If $A$ and $B$ be subsets of a group $G$ we define $$AB := \{ab \mid a\in A, b\in B\}$$then $AB$ is a subset of $G$. Note that the multiplication of subsets of $G$ is associative because the operation in $G$ is associative. 

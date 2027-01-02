@@ -32,15 +32,6 @@ An *endofunctor* is a functor whose domain is equal to its codomain.
 
 This is possible becuase of the $n$th singular homology functor $H_n: \sf Top_* \to Group$. 
 
-**Def:** A *contravariant functor* $F$ from $\sf C$ to $\sf D$ is a functor $F: \sf C^\text{op}\to D$. Explicitly, this consists of the following data:
-- An object $F(c)\in \sf D$, for each object $c\in\sf C$.
-- A morphism $F(f):F(c') \to F(c)\in \sf D$, for each morphism $f:c\to c'\in \sf C$, so that the domain and codomain of $F(f)$ are, respectively, equal to $F$ applied to the codomain or domain of $f$. 
-The assignment are required to satisfy the following two *functoriality axioms*:
-- For each composable pair $f, g$ in $\sf C$, $F(f) \circ F(g) = F(g\circ f)$.
-- For each object $c$ in $\sf C$, $F(\text{id}_c) = \text{id}_{F(c)}$ 
-
-**Notation:** To avoid unnatural arrow-theoretic representations, a morphis in the domain of a functor $F: \sf C^\text{op}\to D$ will always be depicted as an arrow $f:c\to c'$ in $\sf C$, pointing from its domain in $\sf C$ to its codomain in $\sf C$. Similarly, its image will always be depicted as the arrow ${F(f): F(c') \to F(c)}$ in $\sf D$, pointing from its domain to its codomain. 
-
 **Def:** Given functors $F: \sf D\to C$ and $G: \sf E\to C$, then there is a category, called the *comma category* $F\downarrow G$, which has 
 - as objects, triples $(d\in {\sf D}, e\in {\sf E}, f: F(d) \to G(e) \in {\sf C})$, and
 - as morphism $(d, e, f)\to (d', e', f')$, a pair of morphisms $(h: d\to d', k: e\to e')$ so that the square
@@ -57,7 +48,23 @@ The assignment are required to satisfy the following two *functoriality axioms*:
 ```
 commutes in $\sf C$, i.e., so that $f'\circ F(h) = G(k) \circ f$.
 
-**Prop:** We can define two projection functors $\text{dom}:$  
+**Prop:** We can define a projection functor $\text{dom}: \sf F \downarrow G \to D$ to be defined via:
+- $\text{dom}((d, e, f)) = d$, and
+- $\text{dom}((h, k)) = h$.
+Similarly, we define a projection functor to the codomain $\text{cod}: \sf F\downarrow G \to E$ to ve defined via
+- $\text{cod}((d, e, f)) = e$, and
+- $\text{cod}((h, k)) = k$.
+
+**Prop:** Let $\sf C$ be a category and $c$ be an object in that category. If $\mathbf 1$ is the terminal category, then the functor $\Delta_c: \mathbf 1\to \sf C$ that sends $*$ to $c$ leads to $\mathsf C/c\cong \text{id}_\mathsf C\downarrow \Delta_c$ and $c/\mathsf C \cong \Delta_c \downarrow \text{id}_\mathsf C$. 
+
+**Def:** A *contravariant functor* $F$ from $\sf C$ to $\sf D$ is a functor $F: \sf C^\text{op}\to D$. Explicitly, this consists of the following data:
+- An object $F(c)\in \sf D$, for each object $c\in\sf C$.
+- A morphism $F(f):F(c') \to F(c)\in \sf D$, for each morphism $f:c\to c'\in \sf C$, so that the domain and codomain of $F(f)$ are, respectively, equal to $F$ applied to the codomain or domain of $f$. 
+The assignment are required to satisfy the following two *functoriality axioms*:
+- For each composable pair $f, g$ in $\sf C$, $F(f) \circ F(g) = F(g\circ f)$.
+- For each object $c$ in $\sf C$, $F(\text{id}_c) = \text{id}_{F(c)}$ 
+
+**Notation:** To avoid unnatural arrow-theoretic representations, a morphis in the domain of a functor $F: \sf C^\text{op}\to D$ will always be depicted as an arrow $f:c\to c'$ in $\sf C$, pointing from its domain in $\sf C$ to its codomain in $\sf C$. Similarly, its image will always be depicted as the arrow ${F(f): F(c') \to F(c)}$ in $\sf D$, pointing from its domain to its codomain. 
 
 **Examples:** 
 - The contravariant power set functor $P: \sf Set^\text{op}\to Set$ sends a set $X$ to its power set $\mathcal P(X)$ and a function $f:X \to Y$ to the inverse function $f^{-1}: \mathcal P(Y) \to \mathcal P(X)$ that sends $B\subseteq Y$ to $f^{-1}[B]$. 
@@ -69,7 +76,7 @@ commutes in $\sf C$, i.e., so that $f'\circ F(h) = G(k) \circ f$.
 
 **Examples:**
 - A typical example is the functor $\mathcal O(X)^\text{op}\to \sf Set$ whose domain is the poset $\mathcal O(X)$ of open subsets of a topological space $X$ and whose value at $U\subseteq X$ is the set of continuous real-valued functions on $U$. The action on morphisms is by restriction. 
-- Let $\Delta$ be the category of finite non-empty ordinals and order preserving maps. Additionally, we calle $\Delta$ the *simplex category*. Presheaves on $\Delta$ are called *simplicial sets*.
+- Let $\Delta$ be the category of finite non-empty ordinals and order preserving maps. Additionally, we call $\Delta$ the *simplex category*. Set-valued presheaves on $\Delta$ are called *simplicial sets*.
 
 **Lemma:** Functors preserve isomorphisms, split monomorphisms, and split epimorphisms.
 

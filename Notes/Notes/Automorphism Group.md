@@ -19,5 +19,6 @@ Links: [[Group Homomorphisms and Isomorphisms]], [[Groups]], [[Abstract and Conc
 
 **Prop:** Let $G$ a group and for any element $h\in G$ fixed, then we define the function $c_h: G \to G$ defined by $c_h(g) = hgh^{-1}$. $c_h \in \text{Aut}(G)$. The automorphisms of the form $c_h$, defined by conjugation by $h$ are called the internal automorphisms of $G$. 
 
-**Prop:** Let $G$ be a group, and we define the group homomorphism $c : G \to \text{Aut}(G)$, for $h, g\in G$, then $c_h(g) = hgh^{-1}$
+**Prop:** Let $G$ be a group, and we define the group homomorphism $c : G \to \text{Aut}(G)$, for ${h, g\in G}$, then $c_h(g) = hgh^{-1}$
 
+**Prop:** We see that $\text{Aut}: \sf Group_{iso}\to Group_{iso}$ is an endofunctor, where $\sf Group_{iso}$ is the category of groups and group isomorphisms. 
